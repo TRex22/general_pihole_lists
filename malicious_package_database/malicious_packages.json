@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T21:16:08Z",
-  "total": 59620,
+  "generated_at": "2026-11-29T21:16:17Z",
+  "total": 59621,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -12302,6 +12302,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alogithms",
           "title": "PyPI/alogithms"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "alogrithms",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alogrithms",
+          "title": "PyPI/alogrithms"
         }
       ],
       "first_seen": null,
