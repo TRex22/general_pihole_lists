@@ -1,6 +1,6 @@
 # Pi-hole Allowlist - Exceptions from uBlock Origin filter lists
-# Generated: 2026-11-29T21:06:04Z
-# Total domains: 895
+# Generated: 2026-11-30T21:06:42Z
+# Total domains: 894
 # Sources: ublock-filters, ublock-badware, ublock-privacy, ublock-unbreak, easylist, easyprivacy, peter-lowe, urlhaus-malware, adguard-dns, steven-black-hosts, energized-basic, oisd-basic
 #
 # Usage: Add these domains to Pi-hole's whitelist
@@ -751,7 +751,6 @@ ssai.aniview.com
 ssl-images-amazon.com
 stackblitz.com
 starachowice.eu
-startimez.com
 startpage.com
 stash.roistat.com
 static-cdn.hotjar.com

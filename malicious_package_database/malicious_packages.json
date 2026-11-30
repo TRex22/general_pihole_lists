@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:16:17Z",
-  "total": 59621,
+  "generated_at": "2026-11-30T21:18:14Z",
+  "total": 59653,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -6896,6 +6896,18 @@
       "last_seen": null
     },
     {
+      "name": "happyone.msbuildanalyzer",
+      "type": "NuGet",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/happyone.msbuildanalyzer",
+          "title": "NuGet/happyone.msbuildanalyzer"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "harmonyx.net",
       "type": "NuGet",
       "sources": [
@@ -6950,6 +6962,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/iamrootx",
           "title": "NuGet/iamrootx"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "initializecustombutton",
+      "type": "NuGet",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/initializecustombutton",
+          "title": "NuGet/initializecustombutton"
         }
       ],
       "first_seen": null,
@@ -8504,6 +8528,18 @@
       "last_seen": null
     },
     {
+      "name": "revertbuttonicon",
+      "type": "NuGet",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/revertbuttonicon",
+          "title": "NuGet/revertbuttonicon"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "rg.plugins.popups.net",
       "type": "NuGet",
       "sources": [
@@ -8654,6 +8690,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/seedefender",
           "title": "NuGet/seedefender"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "setbuttoncolor",
+      "type": "NuGet",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/nuget/setbuttoncolor",
+          "title": "NuGet/setbuttoncolor"
         }
       ],
       "first_seen": null,
@@ -14965,6 +15013,18 @@
       "last_seen": "2025-02-26"
     },
     {
+      "name": "autoreply",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/autoreply",
+          "title": "PyPI/autoreply"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "autorequirements",
       "type": "PyPI",
       "sources": [
@@ -18019,6 +18079,66 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bonsaitree1",
           "title": "PyPI/bonsaitree1"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "boogipoper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/boogipoper",
+          "title": "PyPI/boogipoper"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "boogishell",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/boogishell",
+          "title": "PyPI/boogishell"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "boogishell2",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/boogishell2",
+          "title": "PyPI/boogishell2"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "boogishell3",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/boogishell3",
+          "title": "PyPI/boogishell3"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "boogishell4",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/boogishell4",
+          "title": "PyPI/boogishell4"
         }
       ],
       "first_seen": null,
@@ -28963,6 +29083,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/d1snakegame",
           "title": "PyPI/d1snakegame"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "d42-core-app-saas",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/d42-core-app-saas",
+          "title": "PyPI/d42-core-app-saas"
         }
       ],
       "first_seen": null,
@@ -76518,6 +76650,30 @@
       "last_seen": null
     },
     {
+      "name": "myshellcode2",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/myshellcode2",
+          "title": "PyPI/myshellcode2"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "myshellcode4",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/myshellcode4",
+          "title": "PyPI/myshellcode4"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "mysupergoodpython",
       "type": "PyPI",
       "sources": [
@@ -112765,12 +112921,36 @@
       "last_seen": null
     },
     {
+      "name": "saazsdz",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/saazsdz",
+          "title": "PyPI/saazsdz"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "sadonion",
       "type": "PyPI",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/sadonion",
           "title": "PyPI/sadonion"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "sadsacxz",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/sadsacxz",
+          "title": "PyPI/sadsacxz"
         }
       ],
       "first_seen": null,
@@ -125197,6 +125377,30 @@
       "last_seen": null
     },
     {
+      "name": "shellapp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/shellapp",
+          "title": "PyPI/shellapp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "shellapp1",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/shellapp1",
+          "title": "PyPI/shellapp1"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "shellexec",
       "type": "PyPI",
       "sources": [
@@ -127471,6 +127675,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/spanner-client",
           "title": "PyPI/spanner-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "spaproject",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/spaproject",
+          "title": "PyPI/spaproject"
         }
       ],
       "first_seen": null,
@@ -154452,6 +154668,30 @@
       "last_seen": null
     },
     {
+      "name": "xxxsss",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/xxxsss",
+          "title": "PyPI/xxxsss"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "xxxxssss",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/xxxxssss",
+          "title": "PyPI/xxxxssss"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "xyq-drama-skill",
       "type": "PyPI",
       "sources": [
@@ -155538,6 +155778,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ztasimb",
           "title": "PyPI/ztasimb"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "zwhrce",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/zwhrce",
+          "title": "PyPI/zwhrce"
         }
       ],
       "first_seen": null,
@@ -235636,6 +235888,18 @@
       "last_seen": null
     },
     {
+      "name": "@cikikomo/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@cikikomo/baileys",
+          "title": "npm/@cikikomo/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@cima/prism-utils",
       "type": "npm",
       "sources": [
@@ -270848,6 +271112,18 @@
       "last_seen": null
     },
     {
+      "name": "@game-node/d.a.t.a-plugin",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@game-node/d.a.t.a-plugin",
+          "title": "npm/@game-node/d.a.t.a-plugin"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@gameforge/http-server",
       "type": "npm",
       "sources": [
@@ -283652,6 +283928,30 @@
       "last_seen": null
     },
     {
+      "name": "@kaels/casileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kaels/casileys",
+          "title": "npm/@kaels/casileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@kaels/ytmusic",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kaels/ytmusic",
+          "title": "npm/@kaels/ytmusic"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@kahoot-frontend/builder-common",
       "type": "npm",
       "sources": [
@@ -287090,6 +287390,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kui-react/button",
           "title": "npm/@kui-react/button"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@kui-react/checkbox",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kui-react/checkbox",
+          "title": "npm/@kui-react/checkbox"
         }
       ],
       "first_seen": null,
@@ -321656,6 +321968,42 @@
       "last_seen": null
     },
     {
+      "name": "@ngp-ui/api-client",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ngp-ui/api-client",
+          "title": "npm/@ngp-ui/api-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ngp-ui/auth-client",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ngp-ui/auth-client",
+          "title": "npm/@ngp-ui/auth-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ngp-ui/context-providers",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ngp-ui/context-providers",
+          "title": "npm/@ngp-ui/context-providers"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@ngt-frontend/widgets-core",
       "type": "npm",
       "sources": [
@@ -325022,6 +325370,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@open-banking/cabinet-providers",
           "title": "npm/@open-banking/cabinet-providers"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@open-source-consent/ui",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@open-source-consent/ui",
+          "title": "npm/@open-source-consent/ui"
         }
       ],
       "first_seen": null,
@@ -366738,6 +367098,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@whs4/whs4_npm",
           "title": "npm/@whs4/whs4_npm"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@whuthj/dsh-frpc-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@whuthj/dsh-frpc-darwin-arm64",
+          "title": "npm/@whuthj/dsh-frpc-darwin-arm64"
         }
       ],
       "first_seen": null,
@@ -599733,6 +600105,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/baileys-p",
           "title": "npm/baileys-p"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "baileys-reseh",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/baileys-reseh",
+          "title": "npm/baileys-reseh"
         }
       ],
       "first_seen": null,
