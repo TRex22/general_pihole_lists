@@ -1,6 +1,6 @@
 # Pi-hole Allowlist - Exceptions from uBlock Origin filter lists
-# Generated: 2026-12-02T21:08:09Z
-# Total domains: 894
+# Generated: 2026-12-03T21:07:48Z
+# Total domains: 885
 # Sources: ublock-filters, ublock-badware, ublock-privacy, ublock-unbreak, easylist, easyprivacy, peter-lowe, urlhaus-malware, adguard-dns, steven-black-hosts, energized-basic, oisd-basic
 #
 # Usage: Add these domains to Pi-hole's whitelist
@@ -54,7 +54,6 @@ akinator.com.cdn.ezoic.net
 akinator.mobi.cdn.ezoic.net
 alibaba.tanx.com
 aliexpress.com
-allkaicerteam.com
 amazon.ae
 amazon.ca
 amazon.cn
@@ -291,7 +290,6 @@ dynamicpapers.com
 e-dnevnik.skole.hr
 e-komplet.dk
 e11956.x.akamaiedge.net
-easyreaders.site
 ebookdz.com
 econcal.forexprostools.com
 edge.permutive.app
@@ -449,7 +447,6 @@ jbzdy.com.pl
 jetzt.de
 js.sentry-cdn.com
 jsfiddle.net
-judicialcaselaw.com
 justlightnovels.com
 k12-company.ru
 k258059.net
@@ -590,7 +587,6 @@ official.paymaya.com
 oisd.nl
 om-ssl.consorsbank.de
 omsc.kpn.com
-onbatch.my.id
 ondemand.sas.com
 oneline.nextday.media
 onemanhua.com
@@ -693,12 +689,10 @@ rte.ie
 rtl.it
 rtoaster.jp
 runescape.wiki
-ryuukoi.web.id
 s.bluecore.com
 s2.coinmarketcap.com
 saarbruecker-zeitung.de
 sabervivirtv.com
-savetolink.com
 savings.bizx.info
 sbs.demdex.net
 sc2casts.com
@@ -721,7 +715,6 @@ sgtm.farmasave.it
 sh.st
 shahid.mbc.net
 shana.pe.kr
-shirainime.com
 signin.verizon.com
 simpleanalyticsexternal.com
 siouxcityjournal.com
@@ -825,7 +818,6 @@ ubisoft.com.first-party-js.datadome.co
 ucoz.com
 uii.io
 unfriend-app.com
-unlockapk.com
 unsubscribe.email.premierleague.com
 unsubscribe.lhinsights.com
 urldefense.com
@@ -875,7 +867,6 @@ wikibooks.org
 wikidata.org
 wikinews.org
 wikiquote.org
-wikitrik.com
 wikiversity.org
 wiktionary.org
 windows10gadgets.pro

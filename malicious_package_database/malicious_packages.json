@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T21:19:13Z",
-  "total": 59725,
+  "generated_at": "2026-12-03T21:19:39Z",
+  "total": 59768,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -19831,6 +19831,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/calctestchristmas",
           "title": "PyPI/calctestchristmas"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "calculates",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/calculates",
+          "title": "PyPI/calculates"
         }
       ],
       "first_seen": null,
@@ -50347,6 +50359,18 @@
       "last_seen": null
     },
     {
+      "name": "ghraphy",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ghraphy",
+          "title": "PyPI/ghraphy"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "giantmidi-piano",
       "type": "PyPI",
       "sources": [
@@ -75540,6 +75564,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/modelworks",
           "title": "PyPI/modelworks"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "modern-csv",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/modern-csv",
+          "title": "PyPI/modern-csv"
         }
       ],
       "first_seen": null,
@@ -101546,6 +101582,18 @@
       "last_seen": null
     },
     {
+      "name": "pylithium",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pylithium",
+          "title": "PyPI/pylithium"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "pylogfmt",
       "type": "PyPI",
       "sources": [
@@ -113191,6 +113239,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/sap-quarterly-report",
           "title": "PyPI/sap-quarterly-report"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "saql4l",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/saql4l",
+          "title": "PyPI/saql4l"
         }
       ],
       "first_seen": null,
@@ -147858,6 +147918,18 @@
       "last_seen": null
     },
     {
+      "name": "update-packages",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/update-packages",
+          "title": "PyPI/update-packages"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "update-request",
       "type": "PyPI",
       "sources": [
@@ -172230,6 +172302,102 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/codon",
           "title": "RubyGems/codon"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck",
+          "title": "RubyGems/coincheck"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck-api",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck-api",
+          "title": "RubyGems/coincheck-api"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck-common",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck-common",
+          "title": "RubyGems/coincheck-common"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck-core",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck-core",
+          "title": "RubyGems/coincheck-core"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck-main",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck-main",
+          "title": "RubyGems/coincheck-main"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck-test",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck-test",
+          "title": "RubyGems/coincheck-test"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck_core",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck_core",
+          "title": "RubyGems/coincheck_core"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coincheck_internal",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/coincheck_internal",
+          "title": "RubyGems/coincheck_internal"
         }
       ],
       "first_seen": null,
@@ -217904,12 +218072,36 @@
       "last_seen": null
     },
     {
+      "name": "@aaasd/pocpoc",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aaasd/pocpoc",
+          "title": "npm/@aaasd/pocpoc"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@aadiam/ibiza-search",
       "type": "npm",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aadiam/ibiza-search",
           "title": "npm/@aadiam/ibiza-search"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@aalgolia/client-analytics",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aalgolia/client-analytics",
+          "title": "npm/@aalgolia/client-analytics"
         }
       ],
       "first_seen": null,
@@ -235852,6 +236044,18 @@
       "last_seen": null
     },
     {
+      "name": "@chatbridgeback/wa-core",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@chatbridgeback/wa-core",
+          "title": "npm/@chatbridgeback/wa-core"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@chatbridgeworld/baileys",
       "type": "npm",
       "sources": [
@@ -236314,6 +236518,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@clalit/fetlife-assets",
           "title": "npm/@clalit/fetlife-assets"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@claude-ai/anima-flow",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@claude-ai/anima-flow",
+          "title": "npm/@claude-ai/anima-flow"
         }
       ],
       "first_seen": null,
@@ -238486,6 +238702,102 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinalpha/fetlife-assets",
           "title": "npm/@coinalpha/fetlife-assets"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/compliance-sdk-react",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/compliance-sdk-react",
+          "title": "npm/@coinme-security/compliance-sdk-react"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/compliance-sdk-react-native",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/compliance-sdk-react-native",
+          "title": "npm/@coinme-security/compliance-sdk-react-native"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/onboarding-sdk-react",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/onboarding-sdk-react",
+          "title": "npm/@coinme-security/onboarding-sdk-react"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/onboarding-sdk-react-native",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/onboarding-sdk-react-native",
+          "title": "npm/@coinme-security/onboarding-sdk-react-native"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/risk-sdk-js",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/risk-sdk-js",
+          "title": "npm/@coinme-security/risk-sdk-js"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/risk-sdk-react-native",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/risk-sdk-react-native",
+          "title": "npm/@coinme-security/risk-sdk-react-native"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/vault-sdk-js",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/vault-sdk-js",
+          "title": "npm/@coinme-security/vault-sdk-js"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@coinme-security/vault-sdk-react-native",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coinme-security/vault-sdk-react-native",
+          "title": "npm/@coinme-security/vault-sdk-react-native"
         }
       ],
       "first_seen": null,
@@ -273956,6 +274268,42 @@
       "last_seen": null
     },
     {
+      "name": "@goriv/bedrock",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@goriv/bedrock",
+          "title": "npm/@goriv/bedrock"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@goriv/dt-lib-lumberjack",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@goriv/dt-lib-lumberjack",
+          "title": "npm/@goriv/dt-lib-lumberjack"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@goriv/eux",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@goriv/eux",
+          "title": "npm/@goriv/eux"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@gpbw-fcop-ui-packages/theme",
       "type": "npm",
       "sources": [
@@ -275282,6 +275630,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@harvest-finance/harvest-strategy-polygon",
           "title": "npm/@harvest-finance/harvest-strategy-polygon"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@haseefai/blip-linux-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@haseefai/blip-linux-arm64",
+          "title": "npm/@haseefai/blip-linux-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@haseefai/blip-linux-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@haseefai/blip-linux-x64",
+          "title": "npm/@haseefai/blip-linux-x64"
         }
       ],
       "first_seen": null,
@@ -303656,6 +304028,18 @@
       "last_seen": null
     },
     {
+      "name": "@maxwell-integrations/web",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@maxwell-integrations/web",
+          "title": "npm/@maxwell-integrations/web"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@mc-donate/donateweb",
       "type": "npm",
       "sources": [
@@ -304562,6 +304946,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@michaljaz/backdoor",
           "title": "npm/@michaljaz/backdoor"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@mickpahpah/availability-test-bbp-99999",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mickpahpah/availability-test-bbp-99999",
+          "title": "npm/@mickpahpah/availability-test-bbp-99999"
         }
       ],
       "first_seen": null,
@@ -322532,6 +322928,18 @@
       "last_seen": null
     },
     {
+      "name": "@ngp-ui/script-test-cleanup",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ngp-ui/script-test-cleanup",
+          "title": "npm/@ngp-ui/script-test-cleanup"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@ngt-frontend/widgets-core",
       "type": "npm",
       "sources": [
@@ -322862,6 +323270,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@nomicsfoundation/web3-sdk",
           "title": "npm/@nomicsfoundation/web3-sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@nonreactive./nexport",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@nonreactive./nexport",
+          "title": "npm/@nonreactive./nexport"
         }
       ],
       "first_seen": null,
@@ -324746,6 +325166,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@onehaufe-platform/amplify-auth",
           "title": "npm/@onehaufe-platform/amplify-auth"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@oneprolabs/hyperbdr-workflow",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@oneprolabs/hyperbdr-workflow",
+          "title": "npm/@oneprolabs/hyperbdr-workflow"
         }
       ],
       "first_seen": null,
@@ -335200,6 +335632,18 @@
       "last_seen": null
     },
     {
+      "name": "@querying/sneaky-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@querying/sneaky-win32-x64",
+          "title": "npm/@querying/sneaky-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@quick-start-soft/quick-document-translator",
       "type": "npm",
       "sources": [
@@ -337896,12 +338340,36 @@
       "last_seen": null
     },
     {
+      "name": "@rivianlabs/dt-rivian-com",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rivianlabs/dt-rivian-com",
+          "title": "npm/@rivianlabs/dt-rivian-com"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@rivianlabs/dt-shop-bag-v0",
       "type": "npm",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rivianlabs/dt-shop-bag-v0",
           "title": "npm/@rivianlabs/dt-shop-bag-v0"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@rivianlabs/test-poc-bbp",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rivianlabs/test-poc-bbp",
+          "title": "npm/@rivianlabs/test-poc-bbp"
         }
       ],
       "first_seen": null,
@@ -432312,6 +432780,18 @@
       "last_seen": null
     },
     {
+      "name": "@zvuk-web/audio-core",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zvuk-web/audio-core",
+          "title": "npm/@zvuk-web/audio-core"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@zynkit/jwtbytes",
       "type": "npm",
       "sources": [
@@ -469440,6 +469920,18 @@
       "last_seen": null
     },
     {
+      "name": "aetheria-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/aetheria-baileys",
+          "title": "npm/aetheria-baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "aetherlog",
       "type": "npm",
       "sources": [
@@ -471035,6 +471527,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/agentbas",
           "title": "npm/agentbas"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "agentbootup",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/agentbootup",
+          "title": "npm/agentbootup"
         }
       ],
       "first_seen": null,
@@ -716603,6 +717107,19 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "using",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "http://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+          "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+          "date": "2026-12-03"
+        }
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "name": "venturo-playwright",
