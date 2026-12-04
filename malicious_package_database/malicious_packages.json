@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:19:39Z",
-  "total": 59768,
+  "generated_at": "2026-12-04T21:17:55Z",
+  "total": 59782,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -374,6 +374,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/tinymember",
           "title": "Cargo/tinymember"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "entiergo.org",
+      "type": "Go",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/go/entiergo.org",
+          "title": "Go/entiergo.org"
         }
       ],
       "first_seen": null,
@@ -24932,6 +24944,18 @@
       "last_seen": null
     },
     {
+      "name": "confext",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/confext",
+          "title": "PyPI/confext"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "config-toolkit",
       "type": "PyPI",
       "sources": [
@@ -33826,18 +33850,6 @@
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/elementary-data",
           "title": "PyPI/elementary-data"
         },
-        {
-          "url": "https://snyk.io/blog/malicious-release-of-elementary-data-pypi-package-steals-cloud-credentials-from-data-engineers/",
-          "title": "Malicious Release of elementary-data PyPI Package Steals Cloud Credentials from Data Engineers"
-        }
-      ],
-      "first_seen": null,
-      "last_seen": null
-    },
-    {
-      "name": "elementary-dataVersion",
-      "type": "PyPI",
-      "sources": [
         {
           "url": "https://snyk.io/blog/malicious-release-of-elementary-data-pypi-package-steals-cloud-credentials-from-data-engineers/",
           "title": "Malicious Release of elementary-data PyPI Package Steals Cloud Credentials from Data Engineers"
@@ -50425,6 +50437,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/gipython",
           "title": "PyPI/gipython"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "git-apple-llvm",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/git-apple-llvm",
+          "title": "PyPI/git-apple-llvm"
         }
       ],
       "first_seen": null,
@@ -72192,6 +72216,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/magtape",
           "title": "PyPI/magtape"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "mailreader",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mailreader",
+          "title": "PyPI/mailreader"
         }
       ],
       "first_seen": null,
@@ -174204,6 +174240,18 @@
       "last_seen": null
     },
     {
+      "name": "enkash-pg",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/enkash-pg",
+          "title": "RubyGems/enkash-pg"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "enpit-weather",
       "type": "RubyGems",
       "sources": [
@@ -196746,6 +196794,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/uxwcookie4",
           "title": "RubyGems/uxwcookie4"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "uznex",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/uznex",
+          "title": "RubyGems/uznex"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "uznex-api-doc",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/uznex-api-doc",
+          "title": "RubyGems/uznex-api-doc"
         }
       ],
       "first_seen": null,
@@ -270164,6 +270236,18 @@
       "last_seen": null
     },
     {
+      "name": "@fliaping/cranibox-desktop-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@fliaping/cranibox-desktop-win32-x64",
+          "title": "npm/@fliaping/cranibox-desktop-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@flight-common/components",
       "type": "npm",
       "sources": [
@@ -281732,6 +281816,42 @@
       "last_seen": null
     },
     {
+      "name": "@isla5mic/aasics",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@isla5mic/aasics",
+          "title": "npm/@isla5mic/aasics"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@isla5mic/scuff",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@isla5mic/scuff",
+          "title": "npm/@isla5mic/scuff"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@isla5mic/test",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@isla5mic/test",
+          "title": "npm/@isla5mic/test"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@isp-frontend-library/melidata",
       "type": "npm",
       "sources": [
@@ -287918,6 +288038,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@krentzen/buffer-reverse",
           "title": "npm/@krentzen/buffer-reverse"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@krispedia/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@krispedia/baileys",
+          "title": "npm/@krispedia/baileys"
         }
       ],
       "first_seen": null,
@@ -359234,6 +359366,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@trashcore/baileys",
           "title": "npm/@trashcore/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@travaxis/travaxis-motion-engine",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@travaxis/travaxis-motion-engine",
+          "title": "npm/@travaxis/travaxis-motion-engine"
         }
       ],
       "first_seen": null,
@@ -590022,6 +590166,18 @@
       "last_seen": null
     },
     {
+      "name": "awesome-cli-builders",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/awesome-cli-builders",
+          "title": "npm/awesome-cli-builders"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "awesome-cli-logger",
       "type": "npm",
       "sources": [
@@ -612825,6 +612981,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/base-encryption",
           "title": "npm/base-encryption"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "base-eth-checksum",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/base-eth-checksum",
+          "title": "npm/base-eth-checksum"
         }
       ],
       "first_seen": null,
