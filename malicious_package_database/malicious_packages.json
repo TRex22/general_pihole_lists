@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:17:55Z",
-  "total": 59782,
+  "generated_at": "2026-12-05T21:17:38Z",
+  "total": 59792,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -13136,6 +13136,30 @@
       "last_seen": null
     },
     {
+      "name": "apimpact",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/apimpact",
+          "title": "PyPI/apimpact"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "apimpact-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/apimpact-sync",
+          "title": "PyPI/apimpact-sync"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "apkeep",
       "type": "PyPI",
       "sources": [
@@ -15535,6 +15559,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/basic-arithmetics",
           "title": "PyPI/basic-arithmetics"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "basic-crypt",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/basic-crypt",
+          "title": "PyPI/basic-crypt"
         }
       ],
       "first_seen": null,
@@ -23457,6 +23493,18 @@
       "last_seen": null
     },
     {
+      "name": "colook",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/colook",
+          "title": "PyPI/colook"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "coloorama",
       "type": "PyPI",
       "sources": [
@@ -24866,6 +24914,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/compresai",
           "title": "PyPI/compresai"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "compress-template",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/compress-template",
+          "title": "PyPI/compress-template"
         }
       ],
       "first_seen": null,
@@ -93686,6 +93746,18 @@
       "last_seen": null
     },
     {
+      "name": "py-parsedecode",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/py-parsedecode",
+          "title": "PyPI/py-parsedecode"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "py-paypalcandyping",
       "type": "PyPI",
       "sources": [
@@ -102086,6 +102158,18 @@
       "last_seen": null
     },
     {
+      "name": "pyparserdecode",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyparserdecode",
+          "title": "PyPI/pyparserdecode"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "pypdf-fork",
       "type": "PyPI",
       "sources": [
@@ -106680,6 +106764,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ramad",
           "title": "PyPI/ramad"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "ramap",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ramap",
+          "title": "PyPI/ramap"
         }
       ],
       "first_seen": null,
@@ -132348,6 +132444,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/terraformness",
           "title": "PyPI/terraformness"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tesec",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tesec",
+          "title": "PyPI/tesec"
         }
       ],
       "first_seen": null,
@@ -196806,6 +196914,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/uznex",
           "title": "RubyGems/uznex"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "uznex-api",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/uznex-api",
+          "title": "RubyGems/uznex-api"
         }
       ],
       "first_seen": null,
