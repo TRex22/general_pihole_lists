@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:17:53Z",
-  "total": 59874,
+  "generated_at": "2026-12-08T21:19:06Z",
+  "total": 59899,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -82162,6 +82162,18 @@
       "last_seen": null
     },
     {
+      "name": "personals",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/personals",
+          "title": "PyPI/personals"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "petace",
       "type": "PyPI",
       "sources": [
@@ -153343,6 +153355,18 @@
       "last_seen": null
     },
     {
+      "name": "weex-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/weex-mcp",
+          "title": "PyPI/weex-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "wehaveatogether",
       "type": "PyPI",
       "sources": [
@@ -156750,6 +156774,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/a_test-gem",
           "title": "RubyGems/a_test-gem"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "aaaresultfetchx",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/aaaresultfetchx",
+          "title": "RubyGems/aaaresultfetchx"
         }
       ],
       "first_seen": null,
@@ -177720,6 +177756,30 @@
       "last_seen": null
     },
     {
+      "name": "lambfetchx548811",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/lambfetchx548811",
+          "title": "RubyGems/lambfetchx548811"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "lambfetchx550961",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/lambfetchx550961",
+          "title": "RubyGems/lambfetchx550961"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "lambfossilproxyoai",
       "type": "RubyGems",
       "sources": [
@@ -191268,6 +191328,18 @@
       "last_seen": null
     },
     {
+      "name": "slnleaker5",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/slnleaker5",
+          "title": "RubyGems/slnleaker5"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "slnmid10000",
       "type": "RubyGems",
       "sources": [
@@ -202980,12 +203052,36 @@
       "last_seen": null
     },
     {
+      "name": "yardbreakerxqh1778552850",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/yardbreakerxqh1778552850",
+          "title": "RubyGems/yardbreakerxqh1778552850"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "yardxabc888",
       "type": "RubyGems",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/yardxabc888",
           "title": "RubyGems/yardxabc888"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "yardxabc889",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/yardxabc889",
+          "title": "RubyGems/yardxabc889"
         }
       ],
       "first_seen": null,
@@ -208104,6 +208200,18 @@
       "last_seen": null
     },
     {
+      "name": "zzsouthrunner",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/zzsouthrunner",
+          "title": "RubyGems/zzsouthrunner"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "zztargettest18587",
       "type": "RubyGems",
       "sources": [
@@ -208422,6 +208530,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/zztxtwtmp14",
           "title": "RubyGems/zztxtwtmp14"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "zzwandshostyard",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/zzwandshostyard",
+          "title": "RubyGems/zzwandshostyard"
         }
       ],
       "first_seen": null,
@@ -229418,6 +229538,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@atea/warranty-form",
           "title": "npm/@atea/warranty-form"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@atedone/request-normalizer",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@atedone/request-normalizer",
+          "title": "npm/@atedone/request-normalizer"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@atedone/workspace-bootstrap",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@atedone/workspace-bootstrap",
+          "title": "npm/@atedone/workspace-bootstrap"
         }
       ],
       "first_seen": null,
@@ -263662,6 +263806,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@elfhkry666/baileys",
           "title": "npm/@elfhkry666/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@eliteprotech/libsignal-node",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@eliteprotech/libsignal-node",
+          "title": "npm/@eliteprotech/libsignal-node"
         }
       ],
       "first_seen": null,
@@ -325004,6 +325160,54 @@
       "last_seen": null
     },
     {
+      "name": "@oktz/curve25519-linux-arm64-gnu",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@oktz/curve25519-linux-arm64-gnu",
+          "title": "npm/@oktz/curve25519-linux-arm64-gnu"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@oktz/curve25519-linux-arm64-musl",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@oktz/curve25519-linux-arm64-musl",
+          "title": "npm/@oktz/curve25519-linux-arm64-musl"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@oktz/curve25519-linux-x64-gnu",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@oktz/curve25519-linux-x64-gnu",
+          "title": "npm/@oktz/curve25519-linux-x64-gnu"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@oktz/curve25519-linux-x64-musl",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@oktz/curve25519-linux-x64-musl",
+          "title": "npm/@oktz/curve25519-linux-x64-musl"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@oku-ui/accordion",
       "type": "npm",
       "sources": [
@@ -336656,6 +336860,18 @@
       "last_seen": null
     },
     {
+      "name": "@rafaellxd/cfsolve",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rafaellxd/cfsolve",
+          "title": "npm/@rafaellxd/cfsolve"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@rafaelsene01/agent-flow",
       "type": "npm",
       "sources": [
@@ -341592,12 +341808,72 @@
       "last_seen": null
     },
     {
+      "name": "@selfpentest/bundled-lies",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/bundled-lies",
+          "title": "npm/@selfpentest/bundled-lies"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@selfpentest/demo-cc",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/demo-cc",
+          "title": "npm/@selfpentest/demo-cc"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@selfpentest/eslint-pentest-plugin",
       "type": "npm",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/eslint-pentest-plugin",
           "title": "npm/@selfpentest/eslint-pentest-plugin"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@selfpentest/notpasswdstrength",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/notpasswdstrength",
+          "title": "npm/@selfpentest/notpasswdstrength"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@selfpentest/pentest-my-ci",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/pentest-my-ci",
+          "title": "npm/@selfpentest/pentest-my-ci"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@selfpentest/webpack-plugin",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@selfpentest/webpack-plugin",
+          "title": "npm/@selfpentest/webpack-plugin"
         }
       ],
       "first_seen": null,
@@ -358034,6 +358310,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@themarker/fetlife-assets",
           "title": "npm/@themarker/fetlife-assets"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@thenth8/motion-bridge",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@thenth8/motion-bridge",
+          "title": "npm/@thenth8/motion-bridge"
         }
       ],
       "first_seen": null,
@@ -567732,6 +568020,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/atbash",
           "title": "npm/atbash"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "atedone-nexus-time-shadow-poc",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/atedone-nexus-time-shadow-poc",
+          "title": "npm/atedone-nexus-time-shadow-poc"
         }
       ],
       "first_seen": null,
