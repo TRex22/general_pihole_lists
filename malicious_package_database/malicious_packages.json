@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T21:20:57Z",
-  "total": 60028,
+  "generated_at": "2026-12-11T21:20:14Z",
+  "total": 60036,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -33924,11 +33924,12 @@
         },
         {
           "url": "https://snyk.io/blog/malicious-release-of-elementary-data-pypi-package-steals-cloud-credentials-from-data-engineers/",
-          "title": "Malicious Release of elementary-data PyPI Package Steals Cloud Credentials from Data Engineers"
+          "title": "Malicious Release of elementary-data PyPI Package Steals Cloud Credentials from Data Engineers",
+          "date": "2026-04-28"
         }
       ],
-      "first_seen": null,
-      "last_seen": null
+      "first_seen": "2026-04-28",
+      "last_seen": "2026-04-28"
     },
     {
       "name": "elleuchdhsolvepwn",
@@ -156144,6 +156145,18 @@
       "last_seen": null
     },
     {
+      "name": "zotero-mcp-server",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/zotero-mcp-server",
+          "title": "PyPI/zotero-mcp-server"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "zproxy",
       "type": "PyPI",
       "sources": [
@@ -229208,6 +229221,18 @@
       "last_seen": null
     },
     {
+      "name": "@asukaaaa/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@asukaaaa/baileys",
+          "title": "npm/@asukaaaa/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@asura21232/fca-unofficial-nextgen",
       "type": "npm",
       "sources": [
@@ -263776,6 +263801,18 @@
       "last_seen": null
     },
     {
+      "name": "@dyyxyzz/libsignal-dyysilence",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dyyxyzz/libsignal-dyysilence",
+          "title": "npm/@dyyxyzz/libsignal-dyysilence"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@dz-lib/dz-cli",
       "type": "npm",
       "sources": [
@@ -293408,6 +293445,18 @@
       "last_seen": null
     },
     {
+      "name": "@lendkxa/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lendkxa/baileys",
+          "title": "npm/@lendkxa/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@lendkzn/baileys",
       "type": "npm",
       "sources": [
@@ -293666,6 +293715,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lexisnexisrisk/insider-threat-platform",
           "title": "npm/@lexisnexisrisk/insider-threat-platform"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@lexzytechasia/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lexzytechasia/baileys",
+          "title": "npm/@lexzytechasia/baileys"
         }
       ],
       "first_seen": null,
@@ -340380,6 +340441,18 @@
       "last_seen": null
     },
     {
+      "name": "@rizzxdc/libsignal",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rizzxdc/libsignal",
+          "title": "npm/@rizzxdc/libsignal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@rizzzdcc/alwaysrizz",
       "type": "npm",
       "sources": [
@@ -370650,6 +370723,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@whatsappbot/baileys",
           "title": "npm/@whatsappbot/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@whatsva/baileys-interactive-message",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@whatsva/baileys-interactive-message",
+          "title": "npm/@whatsva/baileys-interactive-message"
         }
       ],
       "first_seen": null,
@@ -471552,6 +471637,18 @@
       "last_seen": null
     },
     {
+      "name": "aemeat-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/aemeat-baileys",
+          "title": "npm/aemeat-baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "aemeath-baileys",
       "type": "npm",
       "sources": [
@@ -473921,7 +474018,8 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/mini-shai-hulud-antv-npm-supply-chain-attack/",
-          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account"
+          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account",
+          "date": "2026-05-19"
         },
         {
           "url": "https://snyk.io/blog/bun-based-stealer-hits-sap-cap-js-mbt-npm-packages/",
@@ -473930,7 +474028,7 @@
         }
       ],
       "first_seen": "2026-04-29",
-      "last_seen": "2026-04-29"
+      "last_seen": "2026-05-19"
     },
     {
       "name": "agama_vidhi_in_tamil_pdf_27_2zmnx",
@@ -504202,11 +504300,12 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/embedded-malicious-code-in-tinycolor-and-ngx-bootstrap-releases-on-npm/",
-          "title": "Zero-day Extensive NPM Package Compromise - Shai Hulud Supply Chain Attack"
+          "title": "Zero-day Extensive NPM Package Compromise - Shai Hulud Supply Chain Attack",
+          "date": "2025-09-15"
         }
       ],
-      "first_seen": null,
-      "last_seen": null
+      "first_seen": "2025-09-15",
+      "last_seen": "2025-09-15"
     },
     {
       "name": "alsrep",
@@ -534694,11 +534793,12 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/mini-shai-hulud-antv-npm-supply-chain-attack/",
-          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account"
+          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account",
+          "date": "2026-05-19"
         }
       ],
-      "first_seen": null,
-      "last_seen": null
+      "first_seen": "2026-05-19",
+      "last_seen": "2026-05-19"
     },
     {
       "name": "anyblock-adapter",
@@ -594795,7 +594895,8 @@
         },
         {
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
-          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT"
+          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+          "date": "2026-03-31"
         },
         {
           "url": "https://www.microsoft.com/en-us/security/blog/2026/04/01/mitigating-the-axios-npm-supply-chain-compromise/",
@@ -594803,7 +594904,7 @@
           "date": "2026-04-01"
         }
       ],
-      "first_seen": "2026-04-01",
+      "first_seen": "2026-03-31",
       "last_seen": "2026-04-01"
     },
     {
@@ -718695,10 +718796,11 @@
         },
         {
           "url": "https://snyk.io/blog/mini-shai-hulud-antv-npm-supply-chain-attack/",
-          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account"
+          "title": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account",
+          "date": "2026-05-19"
         }
       ],
-      "first_seen": "2026-06-04",
+      "first_seen": "2026-05-19",
       "last_seen": "2026-06-04"
     },
     {
@@ -719083,11 +719185,12 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
-          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT"
+          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+          "date": "2026-03-31"
         }
       ],
-      "first_seen": null,
-      "last_seen": null
+      "first_seen": "2026-03-31",
+      "last_seen": "2026-03-31"
     },
     {
       "name": "inside",
@@ -719482,7 +719585,8 @@
         },
         {
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
-          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT"
+          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+          "date": "2026-03-31"
         },
         {
           "url": "http://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
@@ -719490,7 +719594,7 @@
           "date": "2026-11-12"
         }
       ],
-      "first_seen": "2026-05-11",
+      "first_seen": "2026-03-31",
       "last_seen": "2026-11-12"
     },
     {
@@ -719560,7 +719664,8 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
-          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT"
+          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+          "date": "2026-03-31"
         },
         {
           "url": "https://snyk.io/blog/weaponizing-ai-coding-agents-for-malware-in-the-nx-malicious-package/",
@@ -720060,11 +720165,12 @@
       "sources": [
         {
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
-          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT"
+          "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+          "date": "2026-03-31"
         }
       ],
-      "first_seen": null,
-      "last_seen": null
+      "first_seen": "2026-03-31",
+      "last_seen": "2026-03-31"
     },
     {
       "name": "staff-account",

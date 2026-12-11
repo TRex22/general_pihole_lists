@@ -1,7 +1,7 @@
 # Pi-hole Allowlist - Privacy Badger yellowlist + optional DNT domains
-# Generated: 2026-12-10T21:07:20Z
+# Generated: 2026-12-11T21:06:31Z
 # Sources: https://raw.githubusercontent.com/EFForg/privacybadger/master/src/data/seed.json, https://www.eff.org/files/pbconfig.json
-# Total domains: 818
+# Total domains: 819
 #
 # Yellowlist: permitted trackers (e.g. login/payment providers)
 
@@ -223,6 +223,7 @@ checkout.hostinger.com
 checkout.razorpay.com
 cidades.rdstation.com.br
 cineca.it
+clarip.com
 classy.org
 client.axept.io
 client.px-cdn.net

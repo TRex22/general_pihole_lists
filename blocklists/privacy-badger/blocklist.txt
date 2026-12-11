@@ -1,8 +1,8 @@
 ! Pi-hole Blocklist (ABP format) - Generated from Privacy Badger seed data
-! Generated: 2026-12-10T21:07:20Z
+! Generated: 2026-12-11T21:06:31Z
 ! Source: https://raw.githubusercontent.com/EFForg/privacybadger/master/src/data/seed.json
 ! Options: default options
-! Total domains: 2963
+! Total domains: 2962
 !
 ! Includes: 'block' action domains (cross-site cookie trackers)
 ! Format: ||domain^ blocks domain and all subdomains (ABP/uBlock syntax)
@@ -625,7 +625,6 @@
 ||ck-ie.com^
 ||clairedefermat.com^
 ||clammyendearedkeg.com^
-||clarip.com^
 ||clarity.ms^
 ||clarium.io^
 ||claydar.com^
