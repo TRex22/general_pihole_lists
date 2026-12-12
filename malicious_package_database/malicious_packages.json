@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:20:14Z",
-  "total": 60036,
+  "generated_at": "2026-12-12T21:19:39Z",
+  "total": 60049,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -13298,6 +13298,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/argsreq",
           "title": "PyPI/argsreq"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "argus-fim",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/argus-fim",
+          "title": "PyPI/argus-fim"
         }
       ],
       "first_seen": null,
@@ -164233,6 +164245,30 @@
       "last_seen": null
     },
     {
+      "name": "bilderlings",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/bilderlings",
+          "title": "RubyGems/bilderlings"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bilderlingspay",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/bilderlingspay",
+          "title": "RubyGems/bilderlingspay"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "bilundler",
       "type": "RubyGems",
       "sources": [
@@ -177193,6 +177229,18 @@
       "last_seen": null
     },
     {
+      "name": "imap_authenticate",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/imap_authenticate",
+          "title": "RubyGems/imap_authenticate"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "indonesian-province",
       "type": "RubyGems",
       "sources": [
@@ -188821,12 +188869,84 @@
       "last_seen": null
     },
     {
+      "name": "recurring_tasks",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/recurring_tasks",
+          "title": "RubyGems/recurring_tasks"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "redis_connectable",
       "type": "RubyGems",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redis_connectable",
           "title": "RubyGems/redis_connectable"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "redmica_s3",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redmica_s3",
+          "title": "RubyGems/redmica_s3"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "redmine_custom_workflows",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redmine_custom_workflows",
+          "title": "RubyGems/redmine_custom_workflows"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "redmine_datetime_field",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redmine_datetime_field",
+          "title": "RubyGems/redmine_datetime_field"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "redmine_omniauth_google",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redmine_omniauth_google",
+          "title": "RubyGems/redmine_omniauth_google"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "redmine_slack",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/redmine_slack",
+          "title": "RubyGems/redmine_slack"
         }
       ],
       "first_seen": null,
@@ -195679,6 +195799,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/throttle-requests",
           "title": "RubyGems/throttle-requests"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tillo",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/tillo",
+          "title": "RubyGems/tillo"
         }
       ],
       "first_seen": null,
@@ -374737,6 +374869,18 @@
       "last_seen": null
     },
     {
+      "name": "@yoonseoklee/lac",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@yoonseoklee/lac",
+          "title": "npm/@yoonseoklee/lac"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@yoshinos1/npm-shell",
       "type": "npm",
       "sources": [
@@ -429799,6 +429943,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zaxius/baileys",
           "title": "npm/@zaxius/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@zebbern/hacktricks-mcp",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zebbern/hacktricks-mcp",
+          "title": "npm/@zebbern/hacktricks-mcp"
         }
       ],
       "first_seen": null,
