@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:19:39Z",
-  "total": 60049,
+  "generated_at": "2026-12-13T21:19:44Z",
+  "total": 60062,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -12836,6 +12836,18 @@
       "last_seen": null
     },
     {
+      "name": "anthropic-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/anthropic-utils",
+          "title": "PyPI/anthropic-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "anthropickit",
       "type": "PyPI",
       "sources": [
@@ -22547,6 +22559,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/claude-lite",
           "title": "PyPI/claude-lite"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "claude-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/claude-utils",
+          "title": "PyPI/claude-utils"
         }
       ],
       "first_seen": null,
@@ -60514,6 +60538,30 @@
       "last_seen": null
     },
     {
+      "name": "lib-python-v1-1",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/lib-python-v1-1",
+          "title": "PyPI/lib-python-v1-1"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "lib-python-v1-7",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/lib-python-v1-7",
+          "title": "PyPI/lib-python-v1-7"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "libad",
       "type": "PyPI",
       "sources": [
@@ -74749,6 +74797,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/milleday",
           "title": "PyPI/milleday"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "miloco",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/miloco",
+          "title": "PyPI/miloco"
         }
       ],
       "first_seen": null,
@@ -219273,6 +219333,18 @@
       "last_seen": null
     },
     {
+      "name": "@acidify/yogurt-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@acidify/yogurt-darwin-arm64",
+          "title": "npm/@acidify/yogurt-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@acitons/artifact",
       "type": "npm",
       "sources": [
@@ -228729,6 +228801,18 @@
       "last_seen": null
     },
     {
+      "name": "@appthreat/parsa-darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@appthreat/parsa-darwin-x64",
+          "title": "npm/@appthreat/parsa-darwin-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@appupdate/cdn-sync",
       "type": "npm",
       "sources": [
@@ -230655,6 +230739,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@avantnew/sort-of-package",
           "title": "npm/@avantnew/sort-of-package"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@avi2dg/subquo-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@avi2dg/subquo-darwin-arm64",
+          "title": "npm/@avi2dg/subquo-darwin-arm64"
         }
       ],
       "first_seen": null,
@@ -252617,6 +252713,18 @@
       "last_seen": null
     },
     {
+      "name": "@deveco-test/deveco-code-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@deveco-test/deveco-code-darwin-arm64",
+          "title": "npm/@deveco-test/deveco-code-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@developmentyora/baileyss",
       "type": "npm",
       "sources": [
@@ -261467,6 +261575,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@discord-external/activity-iframe-sdk",
           "title": "npm/@discord-external/activity-iframe-sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@disjukr/execute",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@disjukr/execute",
+          "title": "npm/@disjukr/execute"
         }
       ],
       "first_seen": null,
@@ -306885,6 +307005,18 @@
       "last_seen": null
     },
     {
+      "name": "@mightybot/chief-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mightybot/chief-darwin-arm64",
+          "title": "npm/@mightybot/chief-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@mikudev/beles",
       "type": "npm",
       "sources": [
@@ -333219,6 +333351,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@piewasm/pie-web-npm-package",
           "title": "npm/@piewasm/pie-web-npm-package"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@piezas/mock-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@piezas/mock-win32-x64",
+          "title": "npm/@piezas/mock-win32-x64"
         }
       ],
       "first_seen": null,
@@ -360177,6 +360321,18 @@
       "last_seen": null
     },
     {
+      "name": "@threadedstack/wmd-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@threadedstack/wmd-darwin-arm64",
+          "title": "npm/@threadedstack/wmd-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@thrift-api/drivertrade-web",
       "type": "npm",
       "sources": [
@@ -362463,6 +362619,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ttbc-vmok/public-components",
           "title": "npm/@ttbc-vmok/public-components"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ttsc/graph-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ttsc/graph-darwin-arm64",
+          "title": "npm/@ttsc/graph-darwin-arm64"
         }
       ],
       "first_seen": null,
@@ -365055,6 +365223,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@umschool/platform",
           "title": "npm/@umschool/platform"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@undefineds.co/xpod-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@undefineds.co/xpod-darwin-arm64",
+          "title": "npm/@undefineds.co/xpod-darwin-arm64"
         }
       ],
       "first_seen": null,
@@ -657351,30 +657531,6 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/blue-string-formatter-utilss",
           "title": "npm/blue-string-formatter-utilss"
-        }
-      ],
-      "first_seen": null,
-      "last_seen": null
-    },
-    {
-      "name": "blue_orchid_2000_kdv_russian_flowers_dfr5",
-      "type": "npm",
-      "sources": [
-        {
-          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/blue_orchid_2000_kdv_russian_flowers_dfr5",
-          "title": "npm/blue_orchid_2000_kdv_russian_flowers_dfr5"
-        }
-      ],
-      "first_seen": null,
-      "last_seen": null
-    },
-    {
-      "name": "blue_orchid_2000_kdv_russian_flowers_o9",
-      "type": "npm",
-      "sources": [
-        {
-          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/blue_orchid_2000_kdv_russian_flowers_o9",
-          "title": "npm/blue_orchid_2000_kdv_russian_flowers_o9"
         }
       ],
       "first_seen": null,
