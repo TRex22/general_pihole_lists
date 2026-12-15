@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:21:05Z",
-  "total": 60100,
+  "generated_at": "2026-12-15T21:22:59Z",
+  "total": 60146,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -14228,6 +14228,18 @@
       "last_seen": null
     },
     {
+      "name": "asyn-scan",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/asyn-scan",
+          "title": "PyPI/asyn-scan"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "async-dispatcher",
       "type": "PyPI",
       "sources": [
@@ -24861,6 +24873,11 @@
           "url": "https://jfrog.com/blog/revival-hijack-pypi-hijack-technique-exploited-22k-packages-at-risk/",
           "title": "Revival Hijack – PyPI hijack technique exploited in the wild, puts 22K packages at risk",
           "date": "2024-09-05"
+        },
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
         },
         {
           "url": "https://www.aquasec.com/blog/teamtnt-reemerged-with-new-aggressive-cloud-campaign/",
@@ -71739,6 +71756,19 @@
       "last_seen": null
     },
     {
+      "name": "logs",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultralytics-ai-pwn-request-supply-chain-attack/",
+          "title": "Ultralytics AI Pwn Request Supply Chain Attack",
+          "date": "2024-12-11"
+        }
+      ],
+      "first_seen": "2024-12-11",
+      "last_seen": "2024-12-11"
+    },
+    {
       "name": "loguru-utf8",
       "type": "PyPI",
       "sources": [
@@ -74789,6 +74819,32 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "milesConverter",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
+    },
+    {
+      "name": "milesConverterOnce",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
     },
     {
       "name": "milleday",
@@ -81009,6 +81065,32 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "package_name",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
+    },
+    {
+      "name": "package_nameUsing",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
     },
     {
       "name": "packagecolorslib",
@@ -111014,9 +111096,14 @@
           "url": "https://jfrog.com/blog/introducing-agent-package-resolution/",
           "title": "Coding Agents Just Reopened Your Software Supply Chain Blind Spot",
           "date": "2026-08-25"
+        },
+        {
+          "url": "https://snyk.io/blog/securing-ci-cd-pipeline-with-snyk/",
+          "title": "8 tips for securing your CI/CD pipeline with Snyk",
+          "date": "2023-07-20"
         }
       ],
-      "first_seen": "2026-08-25",
+      "first_seen": "2023-07-20",
       "last_seen": "2026-08-25"
     },
     {
@@ -134131,6 +134218,18 @@
       "last_seen": null
     },
     {
+      "name": "tickmetric",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tickmetric",
+          "title": "PyPI/tickmetric"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tiketoken",
       "type": "PyPI",
       "sources": [
@@ -147485,6 +147584,32 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "twine",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
+    },
+    {
+      "name": "twineOnce",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/ultimate-guide-creating-secure-python-package/",
+          "title": "The ultimate guide to creating a secure Python package",
+          "date": "2024-05-08"
+        }
+      ],
+      "first_seen": "2024-05-08",
+      "last_seen": "2024-05-08"
     },
     {
       "name": "twitch-stream-py",
@@ -216557,6 +216682,19 @@
       "last_seen": null
     },
     {
+      "name": "3up",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/using-insecure-npm-package-manager-defaults/",
+          "title": "Using insecure npm package manager defaults to steal your macOS keyboard shortcuts",
+          "date": "2023-06-28"
+        }
+      ],
+      "first_seen": "2023-06-28",
+      "last_seen": "2023-06-28"
+    },
+    {
       "name": "3vbyq06j1lssbvjrabcl5i1edem06ois",
       "type": "npm",
       "sources": [
@@ -252461,6 +252599,18 @@
       "last_seen": null
     },
     {
+      "name": "@dekzypedia/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dekzypedia/baileys",
+          "title": "npm/@dekzypedia/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@deliveroo/determinator",
       "type": "npm",
       "sources": [
@@ -269993,6 +270143,78 @@
       "last_seen": null
     },
     {
+      "name": "@exchangedevlab/check",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/check",
+          "title": "npm/@exchangedevlab/check"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@exchangedevlab/core",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/core",
+          "title": "npm/@exchangedevlab/core"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@exchangedevlab/devserver",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/devserver",
+          "title": "npm/@exchangedevlab/devserver"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@exchangedevlab/types",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/types",
+          "title": "npm/@exchangedevlab/types"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@exchangedevlab/ui",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/ui",
+          "title": "npm/@exchangedevlab/ui"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@exchangedevlab/ws",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@exchangedevlab/ws",
+          "title": "npm/@exchangedevlab/ws"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@exclipz/baileys",
       "type": "npm",
       "sources": [
@@ -271311,6 +271533,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ferudionz/webautomation",
           "title": "npm/@ferudionz/webautomation"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ferzey/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ferzey/baileys",
+          "title": "npm/@ferzey/baileys"
         }
       ],
       "first_seen": null,
@@ -327537,6 +327771,18 @@
       "last_seen": null
     },
     {
+      "name": "@onecrew/lite-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@onecrew/lite-win32-x64",
+          "title": "npm/@onecrew/lite-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@onehaufe-platform/amplify-auth",
       "type": "npm",
       "sources": [
@@ -339453,6 +339699,18 @@
       "last_seen": null
     },
     {
+      "name": "@realtimex/signals-pp-cli-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@realtimex/signals-pp-cli-darwin-arm64",
+          "title": "npm/@realtimex/signals-pp-cli-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@realty-front/ad",
       "type": "npm",
       "sources": [
@@ -340303,6 +340561,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rennnpm/baileys",
           "title": "npm/@rennnpm/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@rennstore/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rennstore/baileys",
+          "title": "npm/@rennstore/baileys"
         }
       ],
       "first_seen": null,
@@ -347569,6 +347839,18 @@
       "last_seen": null
     },
     {
+      "name": "@shirokocode/shiroko-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@shirokocode/shiroko-baileys",
+          "title": "npm/@shirokocode/shiroko-baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@shithsu/baileys-mod",
       "type": "npm",
       "sources": [
@@ -348277,12 +348559,36 @@
       "last_seen": null
     },
     {
+      "name": "@skyzdev/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@skyzdev/baileys",
+          "title": "npm/@skyzdev/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@skyzeeshop/baileys-mod",
       "type": "npm",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@skyzeeshop/baileys-mod",
           "title": "npm/@skyzeeshop/baileys-mod"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@skyzhee-baileys/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@skyzhee-baileys/baileys",
+          "title": "npm/@skyzhee-baileys/baileys"
         }
       ],
       "first_seen": null,
@@ -364281,6 +364587,32 @@
       "last_seen": null
     },
     {
+      "name": "@types/node",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
+    },
+    {
+      "name": "@types/nodeCreate",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
+    },
+    {
       "name": "@typescript_eslinter/eslint",
       "type": "npm",
       "sources": [
@@ -367723,6 +368055,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@vitemirrorte/element-plus-vite-cli",
           "title": "npm/@vitemirrorte/element-plus-vite-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@vitest-core/vitest",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@vitest-core/vitest",
+          "title": "npm/@vitest-core/vitest"
         }
       ],
       "first_seen": null,
@@ -512106,6 +512450,19 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "amp-html",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        }
+      ],
+      "first_seen": "2022-11-07",
+      "last_seen": "2022-11-07"
     },
     {
       "name": "amp-metrics",
@@ -705634,6 +705991,19 @@
       "last_seen": null
     },
     {
+      "name": "can",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/not-npm-packages-youre-looking-for/",
+          "title": "These aren’t the npm packages you’re looking for",
+          "date": "2022-05-04"
+        }
+      ],
+      "first_seen": "2022-05-04",
+      "last_seen": "2022-05-04"
+    },
+    {
       "name": "can-explorer",
       "type": "npm",
       "sources": [
@@ -719605,6 +719975,16 @@
           "date": "2024-11-04"
         },
         {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        },
+        {
+          "url": "https://snyk.io/blog/detect-prevent-dependency-confusion-attacks-npm-supply-chain-security/",
+          "title": "Detect and prevent dependency confusion attacks on npm to maintain supply chain security",
+          "date": "2021-09-13"
+        },
+        {
           "url": "http://thehackernews.com/2025/08/malicious-pypi-and-npm-packages.html",
           "title": "Malicious PyPI and npm Packages Discovered Exploiting Dependencies in Supply Chain Attacks",
           "date": "2025-08-18"
@@ -719615,8 +719995,21 @@
           "date": "2026-07-03"
         }
       ],
-      "first_seen": "2024-11-04",
+      "first_seen": "2021-09-13",
       "last_seen": "2026-07-03"
+    },
+    {
+      "name": "command.",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
     },
     {
       "name": "Commit",
@@ -719669,6 +720062,32 @@
       "last_seen": "2026-03-31"
     },
     {
+      "name": "cookie-parser",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/how-to-protect-node-js-apps-from-csrf-attacks/",
+          "title": "How to protect Node.js apps from CSRF attacks",
+          "date": "2023-10-17"
+        }
+      ],
+      "first_seen": "2023-10-17",
+      "last_seen": "2023-10-17"
+    },
+    {
+      "name": "cookie-parser.",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/how-to-protect-node-js-apps-from-csrf-attacks/",
+          "title": "How to protect Node.js apps from CSRF attacks",
+          "date": "2023-10-17"
+        }
+      ],
+      "first_seen": "2023-10-17",
+      "last_seen": "2023-10-17"
+    },
+    {
       "name": "customers",
       "type": "npm",
       "sources": [
@@ -719693,6 +720112,58 @@
       "last_seen": null
     },
     {
+      "name": "del-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
+    },
+    {
+      "name": "del-cli7.",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
+    },
+    {
+      "name": "deneuve-package-private",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/exploring-extensions-of-dependency-confusion-attacks-via-npm-package-aliasing/",
+          "title": "Exploring extensions of dependency confusion attacks via npm package aliasing",
+          "date": "2021-11-04"
+        }
+      ],
+      "first_seen": "2021-11-04",
+      "last_seen": "2021-11-04"
+    },
+    {
+      "name": "deneuve-package-privateThis",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/exploring-extensions-of-dependency-confusion-attacks-via-npm-package-aliasing/",
+          "title": "Exploring extensions of dependency confusion attacks via npm package aliasing",
+          "date": "2021-11-04"
+        }
+      ],
+      "first_seen": "2021-11-04",
+      "last_seen": "2021-11-04"
+    },
+    {
       "name": "direct-debit",
       "type": "npm",
       "sources": [
@@ -719703,6 +720174,58 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "django-yauth",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/malicious-packages-open-source-ecosystems/",
+          "title": "The rising trend of malicious packages in open source ecosystems",
+          "date": "2023-03-23"
+        }
+      ],
+      "first_seen": "2023-03-23",
+      "last_seen": "2023-03-23"
+    },
+    {
+      "name": "django-yauth.In",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/malicious-packages-open-source-ecosystems/",
+          "title": "The rising trend of malicious packages in open source ecosystems",
+          "date": "2023-03-23"
+        }
+      ],
+      "first_seen": "2023-03-23",
+      "last_seen": "2023-03-23"
+    },
+    {
+      "name": "dompurify",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/mitigating-dom-clobbering-attacks-javascript/",
+          "title": "Mitigating DOM clobbering attacks in JavaScript",
+          "date": "2023-08-07"
+        }
+      ],
+      "first_seen": "2023-08-07",
+      "last_seen": "2023-08-07"
+    },
+    {
+      "name": "dompurify.",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/mitigating-dom-clobbering-attacks-javascript/",
+          "title": "Mitigating DOM clobbering attacks in JavaScript",
+          "date": "2023-08-07"
+        }
+      ],
+      "first_seen": "2023-08-07",
+      "last_seen": "2023-08-07"
     },
     {
       "name": "drata",
@@ -719765,6 +720288,19 @@
       "last_seen": null
     },
     {
+      "name": "event-stream",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        }
+      ],
+      "first_seen": "2022-11-07",
+      "last_seen": "2022-11-07"
+    },
+    {
       "name": "explicitly",
       "type": "npm",
       "sources": [
@@ -719776,6 +720312,24 @@
       ],
       "first_seen": "2026-04-29",
       "last_seen": "2026-04-29"
+    },
+    {
+      "name": "express",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/preventing-sql-injection-attacks-node-js/",
+          "title": "Preventing SQL injection attacks in Node.js",
+          "date": "2024-02-20"
+        },
+        {
+          "url": "https://snyk.io/blog/how-to-protect-node-js-apps-from-csrf-attacks/",
+          "title": "How to protect Node.js apps from CSRF attacks",
+          "date": "2023-10-17"
+        }
+      ],
+      "first_seen": "2023-10-17",
+      "last_seen": "2024-02-20"
     },
     {
       "name": "fca-eryxenx",
@@ -719955,9 +720509,14 @@
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
           "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
           "date": "2026-03-31"
+        },
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
         }
       ],
-      "first_seen": "2026-03-31",
+      "first_seen": "2025-02-04",
       "last_seen": "2026-03-31"
     },
     {
@@ -720008,6 +720567,19 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "is",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        }
+      ],
+      "first_seen": "2022-11-07",
+      "last_seen": "2022-11-07"
     },
     {
       "name": "jagproject",
@@ -720357,12 +720929,17 @@
           "date": "2026-03-31"
         },
         {
+          "url": "https://snyk.io/blog/exploring-extensions-of-dependency-confusion-attacks-via-npm-package-aliasing/",
+          "title": "Exploring extensions of dependency confusion attacks via npm package aliasing",
+          "date": "2021-11-04"
+        },
+        {
           "url": "http://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
           "title": "Attacker Used 4,837 Hijacked GitHub Accounts to Run a CI Secret Stealer in 1,806+ Repositories",
           "date": "2026-11-12"
         }
       ],
-      "first_seen": "2026-03-31",
+      "first_seen": "2021-11-04",
       "last_seen": "2026-11-12"
     },
     {
@@ -720441,12 +721018,17 @@
           "date": "2025-08-27"
         },
         {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        },
+        {
           "url": "https://www.microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise/",
           "title": "From package to postinstall payload: Inside the Mastra npm supply chain compromise by Sapphire Sleet",
           "date": "2026-06-17"
         }
       ],
-      "first_seen": "2025-08-27",
+      "first_seen": "2022-11-07",
       "last_seen": "2026-06-17"
     },
     {
@@ -720538,6 +721120,19 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "process",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/npm-security-preventing-supply-chain-attacks/",
+          "title": "NPM security: preventing supply chain attacks",
+          "date": "2022-11-07"
+        }
+      ],
+      "first_seen": "2022-11-07",
+      "last_seen": "2022-11-07"
     },
     {
       "name": "process.",
@@ -720868,6 +721463,19 @@
       "last_seen": null
     },
     {
+      "name": "semantic-release",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/best-practices-create-modern-npm-package/",
+          "title": "Best Practices for Creating a Modern npm Package with Security in Mind",
+          "date": "2025-02-04"
+        }
+      ],
+      "first_seen": "2025-02-04",
+      "last_seen": "2025-02-04"
+    },
+    {
       "name": "settings",
       "type": "npm",
       "sources": [
@@ -720935,10 +721543,43 @@
           "url": "https://snyk.io/blog/axios-npm-package-compromised-supply-chain-attack-delivers-cross-platform/",
           "title": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
           "date": "2026-03-31"
+        },
+        {
+          "url": "https://snyk.io/blog/ultralytics-ai-pwn-request-supply-chain-attack/",
+          "title": "Ultralytics AI Pwn Request Supply Chain Attack",
+          "date": "2024-12-11"
+        },
+        {
+          "url": "https://snyk.io/blog/strengthen-security-ci-cd-pipeline/",
+          "title": "How to strengthen security in your CI/CD pipeline",
+          "date": "2023-07-12"
+        },
+        {
+          "url": "https://snyk.io/blog/snyk-c-cpp-security-scanning-ci-pipelines/",
+          "title": "Integrating Snyk Open Source C/C++ security scanning into CI pipelines",
+          "date": "2022-09-08"
+        },
+        {
+          "url": "https://snyk.io/blog/building-a-secure-pipeline-with-github-actions/",
+          "title": "Building a secure CI/CD pipeline with GitHub Actions for your Java Application",
+          "date": "2022-06-27"
         }
       ],
-      "first_seen": "2026-03-31",
+      "first_seen": "2022-06-27",
       "last_seen": "2026-03-31"
+    },
+    {
+      "name": "snyk-to-html",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/snyk-c-cpp-security-scanning-ci-pipelines/",
+          "title": "Integrating Snyk Open Source C/C++ security scanning into CI pipelines",
+          "date": "2022-09-08"
+        }
+      ],
+      "first_seen": "2022-09-08",
+      "last_seen": "2022-09-08"
     },
     {
       "name": "staff-account",
