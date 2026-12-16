@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T21:22:59Z",
-  "total": 60146,
+  "generated_at": "2026-12-16T21:21:10Z",
+  "total": 60160,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -85089,6 +85089,18 @@
       "last_seen": null
     },
     {
+      "name": "port-thread",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/port-thread",
+          "title": "PyPI/port-thread"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "portrait-mode-video",
       "type": "PyPI",
       "sources": [
@@ -101191,6 +101203,54 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhoul",
           "title": "PyPI/pyhoul"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev100",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev100",
+          "title": "PyPI/pyhrev100"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev101",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev101",
+          "title": "PyPI/pyhrev101"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev102",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev102",
+          "title": "PyPI/pyhrev102"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev99",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev99",
+          "title": "PyPI/pyhrev99"
         }
       ],
       "first_seen": null,
@@ -217799,6 +217859,18 @@
       "last_seen": null
     },
     {
+      "name": "7bitsoft",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/7bitsoft",
+          "title": "npm/7bitsoft"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "7h3n00b2",
       "type": "npm",
       "sources": [
@@ -252395,6 +252467,18 @@
       "last_seen": null
     },
     {
+      "name": "@dead.internet.company/llm-redteam-fuzzer",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dead.internet.company/llm-redteam-fuzzer",
+          "title": "npm/@dead.internet.company/llm-redteam-fuzzer"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@deadcode09284814/axios-util",
       "type": "npm",
       "sources": [
@@ -270353,6 +270437,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@expo-probe-ff8e2b/snack-probe-c2a16",
           "title": "npm/@expo-probe-ff8e2b/snack-probe-c2a16"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@expofp/floorplan",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@expofp/floorplan",
+          "title": "npm/@expofp/floorplan"
         }
       ],
       "first_seen": null,
@@ -344587,6 +344683,18 @@
       "last_seen": null
     },
     {
+      "name": "@senpi/runtime",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@senpi/runtime",
+          "title": "npm/@senpi/runtime"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@sensort/common",
       "type": "npm",
       "sources": [
@@ -365867,6 +365975,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@umacloud/knowledge",
           "title": "npm/@umacloud/knowledge"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@umage.ai/decks-viewer-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@umage.ai/decks-viewer-win32-x64",
+          "title": "npm/@umage.ai/decks-viewer-win32-x64"
         }
       ],
       "first_seen": null,
@@ -470943,6 +471063,10 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/adorn",
           "title": "npm/adorn"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/adorn",
+          "title": "npm/adorn"
         }
       ],
       "first_seen": null,
@@ -510574,6 +510698,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/amber-dewdrop-fao020-project",
           "title": "npm/amber-dewdrop-fao020-project"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "amber-drift-web",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/amber-drift-web",
+          "title": "npm/amber-drift-web"
         }
       ],
       "first_seen": null,
@@ -615605,6 +615741,18 @@
       "last_seen": null
     },
     {
+      "name": "banner-debounce-utils",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/banner-debounce-utils",
+          "title": "npm/banner-debounce-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "banquet-runtime-modules",
       "type": "npm",
       "sources": [
@@ -640644,6 +640792,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/betsense-frontend",
           "title": "npm/betsense-frontend"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "betspace-core-ui",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/betspace-core-ui",
+          "title": "npm/betspace-core-ui"
         }
       ],
       "first_seen": null,
@@ -720258,6 +720418,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/edge",
           "title": "npm/edge"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "encrata-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/encrata-cli",
+          "title": "npm/encrata-cli"
         }
       ],
       "first_seen": null,
