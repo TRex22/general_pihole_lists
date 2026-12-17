@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T21:21:10Z",
-  "total": 60160,
+  "generated_at": "2026-12-17T21:20:16Z",
+  "total": 60186,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -55117,6 +55117,18 @@
       "last_seen": null
     },
     {
+      "name": "httpx-retry-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/httpx-retry-kit",
+          "title": "PyPI/httpx-retry-kit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "httpx-utils",
       "type": "PyPI",
       "sources": [
@@ -101245,6 +101257,30 @@
       "last_seen": null
     },
     {
+      "name": "pyhrev200",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev200",
+          "title": "PyPI/pyhrev200"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev201",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev201",
+          "title": "PyPI/pyhrev201"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "pyhrev99",
       "type": "PyPI",
       "sources": [
@@ -103447,6 +103483,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyswyfter",
           "title": "PyPI/pyswyfter"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pysyshelper201",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pysyshelper201",
+          "title": "PyPI/pysyshelper201"
         }
       ],
       "first_seen": null,
@@ -109895,6 +109943,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/request-httpx-9",
           "title": "PyPI/request-httpx-9"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "request-id-logging",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/request-id-logging",
+          "title": "PyPI/request-id-logging"
         }
       ],
       "first_seen": null,
@@ -147190,6 +147250,18 @@
       "last_seen": null
     },
     {
+      "name": "tronspec",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tronspec",
+          "title": "PyPI/tronspec"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tronwalletpy",
       "type": "PyPI",
       "sources": [
@@ -147484,6 +147556,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ttkcalendar",
           "title": "PyPI/ttkcalendar"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "ttl-cache-py",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ttl-cache-py",
+          "title": "PyPI/ttl-cache-py"
         }
       ],
       "first_seen": null,
@@ -229695,6 +229779,18 @@
       "last_seen": null
     },
     {
+      "name": "@asuly/check-logger",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@asuly/check-logger",
+          "title": "npm/@asuly/check-logger"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@asura21232/fca-unofficial-nextgen",
       "type": "npm",
       "sources": [
@@ -234699,6 +234795,18 @@
       "last_seen": null
     },
     {
+      "name": "@bnjs/bs58",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bnjs/bs58",
+          "title": "npm/@bnjs/bs58"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@bodata/angular-client",
       "type": "npm",
       "sources": [
@@ -235532,6 +235640,10 @@
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@budetzzgantenk/baileys",
+          "title": "npm/@budetzzgantenk/baileys"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@budetzzgantenk/baileys",
           "title": "npm/@budetzzgantenk/baileys"
         }
       ],
@@ -252479,6 +252591,18 @@
       "last_seen": null
     },
     {
+      "name": "@dead.internet/hal-ai",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dead.internet/hal-ai",
+          "title": "npm/@dead.internet/hal-ai"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@deadcode09284814/axios-util",
       "type": "npm",
       "sources": [
@@ -262013,6 +262137,10 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@dknzo/soonex-ai",
           "title": "npm/@dknzo/soonex-ai"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dknzo/soonex-ai",
+          "title": "npm/@dknzo/soonex-ai"
         }
       ],
       "first_seen": null,
@@ -269777,6 +269905,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ethena/shared-ui",
           "title": "npm/@ethena/shared-ui"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@etherprojects/logger",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@etherprojects/logger",
+          "title": "npm/@etherprojects/logger"
         }
       ],
       "first_seen": null,
@@ -278457,6 +278597,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@higherlogic/ocfe",
           "title": "npm/@higherlogic/ocfe"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@highflame/overwatch-linux-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@highflame/overwatch-linux-arm64",
+          "title": "npm/@highflame/overwatch-linux-arm64"
         }
       ],
       "first_seen": null,
@@ -291915,6 +292067,18 @@
       "last_seen": null
     },
     {
+      "name": "@landstrip/landstrip-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@landstrip/landstrip-win32-x64",
+          "title": "npm/@landstrip/landstrip-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@lang-chain/common",
       "type": "npm",
       "sources": [
@@ -295593,6 +295757,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@logdna-web/styles",
           "title": "npm/@logdna-web/styles"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@logforge/pino-pretty-logger",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@logforge/pino-pretty-logger",
+          "title": "npm/@logforge/pino-pretty-logger"
         }
       ],
       "first_seen": null,
@@ -304557,6 +304733,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mamans2973/maman",
           "title": "npm/@mamans2973/maman"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@manbaout-08/dsh-virtual-desktop",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@manbaout-08/dsh-virtual-desktop",
+          "title": "npm/@manbaout-08/dsh-virtual-desktop"
         }
       ],
       "first_seen": null,
@@ -324891,6 +325079,18 @@
       "last_seen": null
     },
     {
+      "name": "@neope/keyframe-sync",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@neope/keyframe-sync",
+          "title": "npm/@neope/keyframe-sync"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@neroxkira/vangal-baileys",
       "type": "npm",
       "sources": [
@@ -339531,6 +339731,18 @@
       "last_seen": null
     },
     {
+      "name": "@reachdog/mcp",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@reachdog/mcp",
+          "title": "npm/@reachdog/mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@react-case/option",
       "type": "npm",
       "sources": [
@@ -347929,6 +348141,10 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@shinzepelly/libsignal-node",
           "title": "npm/@shinzepelly/libsignal-node"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@shinzepelly/libsignal-node",
+          "title": "npm/@shinzepelly/libsignal-node"
         }
       ],
       "first_seen": null,
@@ -348781,6 +348997,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@sl4x0/internal-package",
           "title": "npm/@sl4x0/internal-package"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@slackgram/logger",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@slackgram/logger",
+          "title": "npm/@slackgram/logger"
         }
       ],
       "first_seen": null,
@@ -363315,6 +363543,18 @@
       "last_seen": null
     },
     {
+      "name": "@tsjunk/chalk",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@tsjunk/chalk",
+          "title": "npm/@tsjunk/chalk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@tslogger/pino-pretty-logger",
       "type": "npm",
       "sources": [
@@ -371979,6 +372219,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@winstan/vinston",
           "title": "npm/@winstan/vinston"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@winstonts/winston2",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@winstonts/winston2",
+          "title": "npm/@winstonts/winston2"
         }
       ],
       "first_seen": null,
@@ -431126,6 +431378,10 @@
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@zentrix23/baileys",
+          "title": "npm/@zentrix23/baileys"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zentrix23/baileys",
           "title": "npm/@zentrix23/baileys"
         }
       ],
@@ -496963,6 +497219,30 @@
       "last_seen": null
     },
     {
+      "name": "alderfen-opal",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/alderfen-opal",
+          "title": "npm/alderfen-opal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "alderquay-mist",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/alderquay-mist",
+          "title": "npm/alderquay-mist"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "aldi02-baileys",
       "type": "npm",
       "sources": [
@@ -509137,6 +509417,10 @@
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/alya-baileys",
+          "title": "npm/alya-baileys"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/alya-baileys",
           "title": "npm/alya-baileys"
         }
       ],
@@ -563075,6 +563359,18 @@
       "last_seen": null
     },
     {
+      "name": "ashvale-garnet",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/ashvale-garnet",
+          "title": "npm/ashvale-garnet"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "asianhallinta-secret",
       "type": "npm",
       "sources": [
@@ -584501,6 +584797,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/avddeploy",
           "title": "npm/avddeploy"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "avelmori",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/avelmori",
+          "title": "npm/avelmori"
         }
       ],
       "first_seen": null,
@@ -650056,6 +650364,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/birch-wj0fs-sfsp2-juniper-project",
           "title": "npm/birch-wj0fs-sfsp2-juniper-project"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "birchmere-agate",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/birchmere-agate",
+          "title": "npm/birchmere-agate"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "birchmere-dune",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/birchmere-dune",
+          "title": "npm/birchmere-dune"
         }
       ],
       "first_seen": null,
