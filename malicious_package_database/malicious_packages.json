@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:20:16Z",
-  "total": 60186,
+  "generated_at": "2026-12-18T21:44:31Z",
+  "total": 60233,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -10292,6 +10292,18 @@
       "last_seen": null
     },
     {
+      "name": "accelerateeinops",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/accelerateeinops",
+          "title": "PyPI/accelerateeinops"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "accesspdp",
       "type": "PyPI",
       "sources": [
@@ -12386,6 +12398,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alpha-booster",
           "title": "PyPI/alpha-booster"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "alphaevo",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alphaevo",
+          "title": "PyPI/alphaevo"
         }
       ],
       "first_seen": null,
@@ -15048,6 +15072,18 @@
       "last_seen": null
     },
     {
+      "name": "auto-edit-video",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/auto-edit-video",
+          "title": "PyPI/auto-edit-video"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "automatic-octo-invention",
       "type": "PyPI",
       "sources": [
@@ -15295,6 +15331,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/azio-perti",
           "title": "PyPI/azio-perti"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "azlin",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/azlin",
+          "title": "PyPI/azlin"
         }
       ],
       "first_seen": null,
@@ -17251,6 +17299,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bip39-py",
           "title": "PyPI/bip39-py"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bip39-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bip39-utils",
+          "title": "PyPI/bip39-utils"
         }
       ],
       "first_seen": null,
@@ -22743,6 +22803,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/clearsrc",
           "title": "PyPI/clearsrc"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "cli-anything-adguardhome",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/cli-anything-adguardhome",
+          "title": "PyPI/cli-anything-adguardhome"
         }
       ],
       "first_seen": null,
@@ -30312,6 +30384,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/defi-sdk-py",
           "title": "PyPI/defi-sdk-py"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "defi-signer-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/defi-signer-utils",
+          "title": "PyPI/defi-signer-utils"
         }
       ],
       "first_seen": null,
@@ -44869,6 +44953,18 @@
       "last_seen": null
     },
     {
+      "name": "eth-account-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-account-utils",
+          "title": "PyPI/eth-account-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "eth-account-wallet",
       "type": "PyPI",
       "sources": [
@@ -44929,6 +45025,30 @@
       "last_seen": null
     },
     {
+      "name": "eth-keychain-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-keychain-utils",
+          "title": "PyPI/eth-keychain-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "eth-keystore-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-keystore-utils",
+          "title": "PyPI/eth-keystore-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "eth-manager",
       "type": "PyPI",
       "sources": [
@@ -44953,6 +45073,30 @@
       "last_seen": null
     },
     {
+      "name": "eth-seed-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-seed-utils",
+          "title": "PyPI/eth-seed-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "eth-signer-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-signer-utils",
+          "title": "PyPI/eth-signer-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "eth-toolkit",
       "type": "PyPI",
       "sources": [
@@ -44971,6 +45115,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-wallet-kit",
           "title": "PyPI/eth-wallet-kit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "eth-wallet-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/eth-wallet-utils",
+          "title": "PyPI/eth-wallet-utils"
         }
       ],
       "first_seen": null,
@@ -56216,6 +56372,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/iiris-new2",
           "title": "PyPI/iiris-new2"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "il-hello-world",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/il-hello-world",
+          "title": "PyPI/il-hello-world"
         }
       ],
       "first_seen": null,
@@ -90565,6 +90733,30 @@
       "last_seen": null
     },
     {
+      "name": "py-eth-keystore",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/py-eth-keystore",
+          "title": "PyPI/py-eth-keystore"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "py-eth-wallet",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/py-eth-wallet",
+          "title": "PyPI/py-eth-wallet"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "py-gamecccpu",
       "type": "PyPI",
       "sources": [
@@ -96841,6 +97033,18 @@
       "last_seen": null
     },
     {
+      "name": "py-solana-wallet",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/py-solana-wallet",
+          "title": "PyPI/py-solana-wallet"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "py-solanautil",
       "type": "PyPI",
       "sources": [
@@ -101275,6 +101479,114 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev201",
           "title": "PyPI/pyhrev201"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev202",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev202",
+          "title": "PyPI/pyhrev202"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev204",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev204",
+          "title": "PyPI/pyhrev204"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev205",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev205",
+          "title": "PyPI/pyhrev205"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev206",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev206",
+          "title": "PyPI/pyhrev206"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev207",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev207",
+          "title": "PyPI/pyhrev207"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev208",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev208",
+          "title": "PyPI/pyhrev208"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev209",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev209",
+          "title": "PyPI/pyhrev209"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev210",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev210",
+          "title": "PyPI/pyhrev210"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev211",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev211",
+          "title": "PyPI/pyhrev211"
         }
       ],
       "first_seen": null,
@@ -114587,6 +114899,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/secmeasure",
           "title": "PyPI/secmeasure"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "secretinspector",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/secretinspector",
+          "title": "PyPI/secretinspector"
         }
       ],
       "first_seen": null,
@@ -127937,6 +128261,18 @@
       "last_seen": null
     },
     {
+      "name": "solidity-test",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/solidity-test",
+          "title": "PyPI/solidity-test"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "solivoxtts",
       "type": "PyPI",
       "sources": [
@@ -129383,6 +129719,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/stdid-nyxprobe",
           "title": "PyPI/stdid-nyxprobe"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "stealerdiscord",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/stealerdiscord",
+          "title": "PyPI/stealerdiscord"
         }
       ],
       "first_seen": null,
@@ -146494,6 +146842,18 @@
       "last_seen": null
     },
     {
+      "name": "tron-wallet-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tron-wallet-utils",
+          "title": "PyPI/tron-wallet-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tronapihelper",
       "type": "PyPI",
       "sources": [
@@ -151873,6 +152233,18 @@
       "last_seen": null
     },
     {
+      "name": "walletconnect-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/walletconnect-utils",
+          "title": "PyPI/walletconnect-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "walletdecoders",
       "type": "PyPI",
       "sources": [
@@ -152659,6 +153031,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/web3-validators",
           "title": "PyPI/web3-validators"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "web3-wallet-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/web3-wallet-utils",
+          "title": "PyPI/web3-wallet-utils"
         }
       ],
       "first_seen": null,
@@ -153955,6 +154339,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/whalebone7-poc",
           "title": "PyPI/whalebone7-poc"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "whatalovelyday",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/whatalovelyday",
+          "title": "PyPI/whatalovelyday"
         }
       ],
       "first_seen": null,
@@ -174918,6 +175314,18 @@
       "last_seen": null
     },
     {
+      "name": "erisrubybackend",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/erisrubybackend",
+          "title": "RubyGems/erisrubybackend"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "et_azure_insights",
       "type": "RubyGems",
       "sources": [
@@ -189708,6 +190116,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/rfetchj",
           "title": "RubyGems/rfetchj"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rgsectest22285path",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/rgsectest22285path",
+          "title": "RubyGems/rgsectest22285path"
         }
       ],
       "first_seen": null,
@@ -229251,6 +229671,42 @@
       "last_seen": null
     },
     {
+      "name": "@aronnaxlin/hop-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aronnaxlin/hop-darwin-arm64",
+          "title": "npm/@aronnaxlin/hop-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@aronnaxlin/hop-darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aronnaxlin/hop-darwin-x64",
+          "title": "npm/@aronnaxlin/hop-darwin-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@aronnaxlin/hop-linux-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aronnaxlin/hop-linux-x64",
+          "title": "npm/@aronnaxlin/hop-linux-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@array-util/nodepull",
       "type": "npm",
       "sources": [
@@ -253455,6 +253911,18 @@
       "last_seen": null
     },
     {
+      "name": "@dexwilt/mf-node",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dexwilt/mf-node",
+          "title": "npm/@dexwilt/mf-node"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@dexwilt/node-fetch",
       "type": "npm",
       "sources": [
@@ -271739,6 +272207,18 @@
       "last_seen": null
     },
     {
+      "name": "@feliciaa/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@feliciaa/baileys",
+          "title": "npm/@feliciaa/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@fer2809fl/baileys",
       "type": "npm",
       "sources": [
@@ -271781,6 +272261,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ferzey/baileys",
           "title": "npm/@ferzey/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ferzx/xbails",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ferzx/xbails",
+          "title": "npm/@ferzx/xbails"
         }
       ],
       "first_seen": null,
@@ -284207,6 +284699,18 @@
       "last_seen": null
     },
     {
+      "name": "@itsliam/cielle",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@itsliam/cielle",
+          "title": "npm/@itsliam/cielle"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@itsmee_aizat.id/baileys",
       "type": "npm",
       "sources": [
@@ -284681,6 +285185,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@jesusvizcaino2021/com.baogong.app-push-permission",
           "title": "npm/@jesusvizcaino2021/com.baogong.app-push-permission"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@jetavie404/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@jetavie404/baileys",
+          "title": "npm/@jetavie404/baileys"
         }
       ],
       "first_seen": null,
@@ -326603,6 +327119,18 @@
       "last_seen": null
     },
     {
+      "name": "@npsin-oreo/design-system",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@npsin-oreo/design-system",
+          "title": "npm/@npsin-oreo/design-system"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@nstark/angular.js",
       "type": "npm",
       "sources": [
@@ -353771,6 +354299,18 @@
       "last_seen": null
     },
     {
+      "name": "@tabrex/helius-sdk",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@tabrex/helius-sdk",
+          "title": "npm/@tabrex/helius-sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@tailwind-core/oxide-linux-x64-gnu",
       "type": "npm",
       "sources": [
@@ -372171,6 +372711,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@whuthj/dsh-frpc-darwin-arm64",
           "title": "npm/@whuthj/dsh-frpc-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@willaimg/yatsp",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@willaimg/yatsp",
+          "title": "npm/@willaimg/yatsp"
         }
       ],
       "first_seen": null,
@@ -721566,6 +722118,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/phantomx-tool-client",
           "title": "npm/phantomx-tool-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "plasmite",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/unmergable/npm/plasmite",
+          "title": "npm/plasmite"
         }
       ],
       "first_seen": null,
