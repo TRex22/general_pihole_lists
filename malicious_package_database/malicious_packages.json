@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T21:44:31Z",
-  "total": 60233,
+  "generated_at": "2026-12-19T21:19:57Z",
+  "total": 60262,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -14036,6 +14036,18 @@
       "last_seen": null
     },
     {
+      "name": "ashcombe-conditions-parser",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ashcombe-conditions-parser",
+          "title": "PyPI/ashcombe-conditions-parser"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "aslmutetion",
       "type": "PyPI",
       "sources": [
@@ -23091,6 +23103,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/cnnct-eaas-corre",
           "title": "PyPI/cnnct-eaas-corre"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "cobalt-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/cobalt-sync",
+          "title": "PyPI/cobalt-sync"
         }
       ],
       "first_seen": null,
@@ -33074,6 +33098,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/dremel",
           "title": "PyPI/dremel"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "driftlink",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/driftlink",
+          "title": "PyPI/driftlink"
         }
       ],
       "first_seen": null,
@@ -47701,6 +47737,42 @@
       "last_seen": null
     },
     {
+      "name": "fixall211",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/fixall211",
+          "title": "PyPI/fixall211"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "fixlayer213",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/fixlayer213",
+          "title": "PyPI/fixlayer213"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "fixlayer215",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/fixlayer215",
+          "title": "PyPI/fixlayer215"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "fkaks",
       "type": "PyPI",
       "sources": [
@@ -53959,6 +54031,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/hexdecpy",
           "title": "PyPI/hexdecpy"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "hexrelay",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/hexrelay",
+          "title": "PyPI/hexrelay"
         }
       ],
       "first_seen": null,
@@ -71007,6 +71091,18 @@
       "last_seen": null
     },
     {
+      "name": "lighter-points-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/lighter-points-mcp",
+          "title": "PyPI/lighter-points-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "lightfm-ext",
       "type": "PyPI",
       "sources": [
@@ -74605,6 +74701,18 @@
       "last_seen": null
     },
     {
+      "name": "memfix212",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/memfix212",
+          "title": "PyPI/memfix212"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "memlib",
       "type": "PyPI",
       "sources": [
@@ -78075,6 +78183,18 @@
       "last_seen": null
     },
     {
+      "name": "nexo-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/nexo-utils",
+          "title": "PyPI/nexo-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "next-vit",
       "type": "PyPI",
       "sources": [
@@ -78177,6 +78297,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/niked",
           "title": "PyPI/niked"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "nimbus-link",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/nimbus-link",
+          "title": "PyPI/nimbus-link"
         }
       ],
       "first_seen": null,
@@ -80695,6 +80827,18 @@
       "last_seen": null
     },
     {
+      "name": "orbit-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/orbit-sync",
+          "title": "PyPI/orbit-sync"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "orchestr8-platform",
       "type": "PyPI",
       "sources": [
@@ -82563,6 +82707,42 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/petace",
           "title": "PyPI/petace"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pexalink",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pexalink",
+          "title": "PyPI/pexalink"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pf-install-canary",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pf-install-canary",
+          "title": "PyPI/pf-install-canary"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pf-install-canary-parent",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pf-install-canary-parent",
+          "title": "PyPI/pf-install-canary-parent"
         }
       ],
       "first_seen": null,
@@ -106841,6 +107021,30 @@
       "last_seen": null
     },
     {
+      "name": "qorin-ui",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/qorin-ui",
+          "title": "PyPI/qorin-ui"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "qorin-widgets",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/qorin-widgets",
+          "title": "PyPI/qorin-widgets"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "qowa",
       "type": "PyPI",
       "sources": [
@@ -106967,6 +107171,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/quantumania",
           "title": "PyPI/quantumania"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "quartz-tools",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/quartz-tools",
+          "title": "PyPI/quartz-tools"
         }
       ],
       "first_seen": null,
@@ -108695,6 +108911,78 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdependency1337",
           "title": "PyPI/rdependency1337"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxheal201",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxheal201",
+          "title": "PyPI/rdxheal201"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxheal202",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxheal202",
+          "title": "PyPI/rdxheal202"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxheal204",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxheal204",
+          "title": "PyPI/rdxheal204"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxhelper209",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxhelper209",
+          "title": "PyPI/rdxhelper209"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxstealth203",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxstealth203",
+          "title": "PyPI/rdxstealth203"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "rdxstealth211",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rdxstealth211",
+          "title": "PyPI/rdxstealth211"
         }
       ],
       "first_seen": null,
@@ -150121,6 +150409,18 @@
       "last_seen": null
     },
     {
+      "name": "veltra-tools",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/veltra-tools",
+          "title": "PyPI/veltra-tools"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "venomenallib",
       "type": "PyPI",
       "sources": [
@@ -154547,6 +154847,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/winrpcexploit",
           "title": "PyPI/winrpcexploit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "winsteal216",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/winsteal216",
+          "title": "PyPI/winsteal216"
         }
       ],
       "first_seen": null,
@@ -238635,6 +238947,18 @@
       "last_seen": null
     },
     {
+      "name": "@clanxdev2027/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@clanxdev2027/baileys",
+          "title": "npm/@clanxdev2027/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@claude-ai/anima-flow",
       "type": "npm",
       "sources": [
@@ -285203,6 +285527,18 @@
       "last_seen": null
     },
     {
+      "name": "@jetavie404/why",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@jetavie404/why",
+          "title": "npm/@jetavie404/why"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@jexkcode/baileys",
       "type": "npm",
       "sources": [
@@ -287789,6 +288125,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@kedem/okdb",
           "title": "npm/@kedem/okdb"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@keirabail/why",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@keirabail/why",
+          "title": "npm/@keirabail/why"
         }
       ],
       "first_seen": null,
