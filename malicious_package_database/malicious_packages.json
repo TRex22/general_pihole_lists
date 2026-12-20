@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T21:19:57Z",
-  "total": 60262,
+  "generated_at": "2026-12-20T21:23:40Z",
+  "total": 60286,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -171,6 +171,18 @@
       "last_seen": null
     },
     {
+      "name": "issuer_node",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/issuer_node",
+          "title": "Cargo/issuer_node"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "littest",
       "type": "Cargo",
       "sources": [
@@ -241,6 +253,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/mysten_metrics",
           "title": "Cargo/mysten_metrics"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "numkeys_cli",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/numkeys_cli",
+          "title": "Cargo/numkeys_cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "numkeys_node",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/numkeys_node",
+          "title": "Cargo/numkeys_node"
         }
       ],
       "first_seen": null,
@@ -90937,6 +90973,18 @@
       "last_seen": null
     },
     {
+      "name": "py-frame-helper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/py-frame-helper",
+          "title": "PyPI/py-frame-helper"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "py-gamecccpu",
       "type": "PyPI",
       "sources": [
@@ -101767,6 +101815,126 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev211",
           "title": "PyPI/pyhrev211"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev213",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev213",
+          "title": "PyPI/pyhrev213"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev214",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev214",
+          "title": "PyPI/pyhrev214"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev215",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev215",
+          "title": "PyPI/pyhrev215"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev216",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev216",
+          "title": "PyPI/pyhrev216"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev217",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev217",
+          "title": "PyPI/pyhrev217"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev218",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev218",
+          "title": "PyPI/pyhrev218"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev219",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev219",
+          "title": "PyPI/pyhrev219"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev220",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev220",
+          "title": "PyPI/pyhrev220"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev221",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev221",
+          "title": "PyPI/pyhrev221"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyhrev222",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyhrev222",
+          "title": "PyPI/pyhrev222"
         }
       ],
       "first_seen": null,
@@ -134524,6 +134692,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/textmesh",
           "title": "PyPI/textmesh"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "textmint",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/textmint",
+          "title": "PyPI/textmint"
         }
       ],
       "first_seen": null,
@@ -224307,6 +224487,18 @@
       "last_seen": null
     },
     {
+      "name": "@alexa-ai/cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@alexa-ai/cli",
+          "title": "npm/@alexa-ai/cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@alexadark/amadeus-api",
       "type": "npm",
       "sources": [
@@ -232005,6 +232197,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@awan_7715/model-viewer-space-opera",
           "title": "npm/@awan_7715/model-viewer-space-opera"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@awangxcode/qiro-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@awangxcode/qiro-baileys",
+          "title": "npm/@awangxcode/qiro-baileys"
         }
       ],
       "first_seen": null,
@@ -241917,6 +242121,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@coralxyz/anchor",
           "title": "npm/@coralxyz/anchor"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@corca-org/ceal-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@corca-org/ceal-win32-x64",
+          "title": "npm/@corca-org/ceal-win32-x64"
         }
       ],
       "first_seen": null,
@@ -275495,6 +275711,18 @@
       "last_seen": null
     },
     {
+      "name": "@glady/glady-rn-uikit-lib",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@glady/glady-rn-uikit-lib",
+          "title": "npm/@glady/glady-rn-uikit-lib"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@gleamkit/engine.io",
       "type": "npm",
       "sources": [
@@ -285029,6 +285257,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@itsliam/cielle",
           "title": "npm/@itsliam/cielle"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@itsliam/ciellevip01",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@itsliam/ciellevip01",
+          "title": "npm/@itsliam/ciellevip01"
         }
       ],
       "first_seen": null,
@@ -307997,6 +308237,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@meli-testing/jest-react",
           "title": "npm/@meli-testing/jest-react"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@mellychan/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mellychan/baileys",
+          "title": "npm/@mellychan/baileys"
         }
       ],
       "first_seen": null,
@@ -340133,6 +340385,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ramp106/timetable",
           "title": "npm/@ramp106/timetable"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@randev350/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@randev350/baileys",
+          "title": "npm/@randev350/baileys"
         }
       ],
       "first_seen": null,
@@ -432373,6 +432637,18 @@
       "last_seen": null
     },
     {
+      "name": "@zervonexx/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zervonexx/baileys",
+          "title": "npm/@zervonexx/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@zesyn/zeditor",
       "type": "npm",
       "sources": [
@@ -432691,6 +432967,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zettle-bo/vertical-navigation",
           "title": "npm/@zettle-bo/vertical-navigation"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@zeusync/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zeusync/baileys",
+          "title": "npm/@zeusync/baileys"
         }
       ],
       "first_seen": null,
