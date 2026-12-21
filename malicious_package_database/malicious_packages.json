@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T21:23:40Z",
-  "total": 60286,
+  "generated_at": "2026-12-21T21:42:25Z",
+  "total": 60303,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -398,6 +398,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/supertag",
           "title": "Cargo/supertag"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tessera_tool",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/tessera_tool",
+          "title": "Cargo/tessera_tool"
         }
       ],
       "first_seen": null,
@@ -19141,6 +19153,18 @@
       "last_seen": null
     },
     {
+      "name": "buildforge-cli",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/buildforge-cli",
+          "title": "PyPI/buildforge-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "buildoslibuploader",
       "type": "PyPI",
       "sources": [
@@ -22451,6 +22475,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ci-metadata-python-logging",
           "title": "PyPI/ci-metadata-python-logging"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "ci-warden",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ci-warden",
+          "title": "PyPI/ci-warden"
         }
       ],
       "first_seen": null,
@@ -30732,6 +30768,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/dependency908",
           "title": "PyPI/dependency908"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "deploykite",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/deploykite",
+          "title": "PyPI/deploykite"
         }
       ],
       "first_seen": null,
@@ -105097,6 +105145,18 @@
       "last_seen": null
     },
     {
+      "name": "python-lib-tmobile-poptoken-builder",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/python-lib-tmobile-poptoken-builder",
+          "title": "PyPI/python-lib-tmobile-poptoken-builder"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "python-module-installer",
       "type": "PyPI",
       "sources": [
@@ -130073,6 +130133,18 @@
       "last_seen": null
     },
     {
+      "name": "stagecraft-ci",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/stagecraft-ci",
+          "title": "PyPI/stagecraft-ci"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "stake-auto-better",
       "type": "PyPI",
       "sources": [
@@ -134776,6 +134848,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tfit",
           "title": "PyPI/tfit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-hosting-utils",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-hosting-utils",
+          "title": "PyPI/tg-hosting-utils"
         }
       ],
       "first_seen": null,
@@ -253947,6 +254031,18 @@
       "last_seen": null
     },
     {
+      "name": "@depaynika/libsignal",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@depaynika/libsignal",
+          "title": "npm/@depaynika/libsignal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@depcon/depconn",
       "type": "npm",
       "sources": [
@@ -263115,6 +263211,18 @@
       "last_seen": null
     },
     {
+      "name": "@ditthtzyriness/kantor-ai-workspace",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ditthtzyriness/kantor-ai-workspace",
+          "title": "npm/@ditthtzyriness/kantor-ai-workspace"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@divineubg/divine",
       "type": "npm",
       "sources": [
@@ -263857,6 +263965,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dpdgroupuk/your-dpd-rest-api-client",
           "title": "npm/@dpdgroupuk/your-dpd-rest-api-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@dprint/darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dprint/darwin-x64",
+          "title": "npm/@dprint/darwin-x64"
         }
       ],
       "first_seen": null,
@@ -281489,6 +281609,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@hishprorg/voluptatum-cupiditate-id",
           "title": "npm/@hishprorg/voluptatum-cupiditate-id"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@hivey/cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@hivey/cli",
+          "title": "npm/@hivey/cli"
         }
       ],
       "first_seen": null,
@@ -324995,6 +325127,30 @@
       "last_seen": null
     },
     {
+      "name": "@nakano-cjs/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@nakano-cjs/baileys",
+          "title": "npm/@nakano-cjs/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@nakano-itsuki/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@nakano-itsuki/baileys",
+          "title": "npm/@nakano-itsuki/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@nakanoo/baileys",
       "type": "npm",
       "sources": [
@@ -335921,6 +336077,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@plentyofcode/reef",
           "title": "npm/@plentyofcode/reef"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@plogme/cdlog",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@plogme/cdlog",
+          "title": "npm/@plogme/cdlog"
         }
       ],
       "first_seen": null,
@@ -349729,6 +349897,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@silgi/yoga",
           "title": "npm/@silgi/yoga"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@silonxx/velo-dep-test",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@silonxx/velo-dep-test",
+          "title": "npm/@silonxx/velo-dep-test"
         }
       ],
       "first_seen": null,
@@ -368283,6 +368463,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@uxbrand-components/logo-widget",
           "title": "npm/@uxbrand-components/logo-widget"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@v12-engine/editor",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@v12-engine/editor",
+          "title": "npm/@v12-engine/editor"
         }
       ],
       "first_seen": null,
@@ -607187,6 +607379,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/baileeys",
           "title": "npm/baileeys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "baileys-2026",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/baileys-2026",
+          "title": "npm/baileys-2026"
         }
       ],
       "first_seen": null,
