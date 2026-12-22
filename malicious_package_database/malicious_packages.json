@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:42:25Z",
-  "total": 60303,
+  "generated_at": "2026-12-22T21:44:05Z",
+  "total": 60346,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -319,6 +319,30 @@
       "last_seen": null
     },
     {
+      "name": "pure_bigint_internal",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/pure_bigint_internal",
+          "title": "Cargo/pure_bigint_internal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyapi",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/pyapi",
+          "title": "Cargo/pyapi"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "replit_ruspty",
       "type": "Cargo",
       "sources": [
@@ -422,6 +446,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/tinymember",
           "title": "Cargo/tinymember"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "warm_cache",
+      "type": "Cargo",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/crates.io/warm_cache",
+          "title": "Cargo/warm_cache"
         }
       ],
       "first_seen": null,
@@ -14174,6 +14210,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/assaulthimars",
           "title": "PyPI/assaulthimars"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "assets-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/assets-sync",
+          "title": "PyPI/assets-sync"
         }
       ],
       "first_seen": null,
@@ -56834,6 +56882,19 @@
       "last_seen": null
     },
     {
+      "name": "in",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+          "title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+          "date": "2026-12-22"
+        }
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
       "name": "incaperror",
       "type": "PyPI",
       "sources": [
@@ -77031,6 +77092,18 @@
       "last_seen": null
     },
     {
+      "name": "my-lib-management",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/my-lib-management",
+          "title": "PyPI/my-lib-management"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "my-main-manager",
       "type": "PyPI",
       "sources": [
@@ -80861,6 +80934,19 @@
       ],
       "first_seen": null,
       "last_seen": null
+    },
+    {
+      "name": "or",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+          "title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+          "date": "2026-12-22"
+        }
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "name": "ora3",
@@ -102901,6 +102987,23 @@
       "last_seen": null
     },
     {
+      "name": "pymilvus",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pymilvus",
+          "title": "PyPI/pymilvus"
+        },
+        {
+          "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+          "title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+          "date": "2026-12-22"
+        }
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
       "name": "pyminor",
       "type": "PyPI",
       "sources": [
@@ -107003,6 +107106,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pywvm",
           "title": "PyPI/pywvm"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pyxcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pyxcp",
+          "title": "PyPI/pyxcp"
         }
       ],
       "first_seen": null,
@@ -155292,6 +155407,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/wr-test",
           "title": "PyPI/wr-test"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "wsebetvsex",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/wsebetvsex",
+          "title": "PyPI/wsebetvsex"
         }
       ],
       "first_seen": null,
@@ -233907,6 +234034,54 @@
       "last_seen": null
     },
     {
+      "name": "@bebiks-npmreg-org/test-mxss-1",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bebiks-npmreg-org/test-mxss-1",
+          "title": "npm/@bebiks-npmreg-org/test-mxss-1"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@bebiks-npmreg-org/test-mxss-small",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bebiks-npmreg-org/test-mxss-small",
+          "title": "npm/@bebiks-npmreg-org/test-mxss-small"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@bebiks-npmreg-org/test-tarlink-4b00a3",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bebiks-npmreg-org/test-tarlink-4b00a3",
+          "title": "npm/@bebiks-npmreg-org/test-tarlink-4b00a3"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@bebiks-npmweb-org/test-npm-xss-meta",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bebiks-npmweb-org/test-npm-xss-meta",
+          "title": "npm/@bebiks-npmweb-org/test-npm-xss-meta"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@behemothx00/cacademee",
       "type": "npm",
       "sources": [
@@ -253173,6 +253348,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@cygnusfi/sdk",
           "title": "npm/@cygnusfi/sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@cynb666/taffy-ver",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@cynb666/taffy-ver",
+          "title": "npm/@cynb666/taffy-ver"
         }
       ],
       "first_seen": null,
@@ -323663,6 +323850,306 @@
       "last_seen": null
     },
     {
+      "name": "@modelcontextprotcol/cleint",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/cleint",
+          "title": "npm/@modelcontextprotcol/cleint"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/clien",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/clien",
+          "title": "npm/@modelcontextprotcol/clien"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/cor",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/cor",
+          "title": "npm/@modelcontextprotcol/cor"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/ext-app",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/ext-app",
+          "title": "npm/@modelcontextprotcol/ext-app"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/nod",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/nod",
+          "title": "npm/@modelcontextprotcol/nod"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/serve",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/serve",
+          "title": "npm/@modelcontextprotcol/serve"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/sever",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/sever",
+          "title": "npm/@modelcontextprotcol/sever"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util1",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util1",
+          "title": "npm/@modelcontextprotcol/util1"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util10",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util10",
+          "title": "npm/@modelcontextprotcol/util10"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util11",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util11",
+          "title": "npm/@modelcontextprotcol/util11"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util12",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util12",
+          "title": "npm/@modelcontextprotcol/util12"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util13",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util13",
+          "title": "npm/@modelcontextprotcol/util13"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util14",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util14",
+          "title": "npm/@modelcontextprotcol/util14"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util15",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util15",
+          "title": "npm/@modelcontextprotcol/util15"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util16",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util16",
+          "title": "npm/@modelcontextprotcol/util16"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util17",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util17",
+          "title": "npm/@modelcontextprotcol/util17"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util18",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util18",
+          "title": "npm/@modelcontextprotcol/util18"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util2",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util2",
+          "title": "npm/@modelcontextprotcol/util2"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util3",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util3",
+          "title": "npm/@modelcontextprotcol/util3"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util4",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util4",
+          "title": "npm/@modelcontextprotcol/util4"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util5",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util5",
+          "title": "npm/@modelcontextprotcol/util5"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util6",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util6",
+          "title": "npm/@modelcontextprotcol/util6"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util7",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util7",
+          "title": "npm/@modelcontextprotcol/util7"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util8",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util8",
+          "title": "npm/@modelcontextprotcol/util8"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@modelcontextprotcol/util9",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@modelcontextprotcol/util9",
+          "title": "npm/@modelcontextprotcol/util9"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@modhamanish/rn-mm-template",
       "type": "npm",
       "sources": [
@@ -332249,6 +332736,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@orbitgtbelgium/time-slider",
           "title": "npm/@orbitgtbelgium/time-slider"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@orbix12/baileyss",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@orbix12/baileyss",
+          "title": "npm/@orbix12/baileyss"
         }
       ],
       "first_seen": null,
@@ -353285,6 +353784,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@starmind/collector-cli",
           "title": "npm/@starmind/collector-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@startvibecoding/vibe-browser-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@startvibecoding/vibe-browser-win32-x64",
+          "title": "npm/@startvibecoding/vibe-browser-win32-x64"
         }
       ],
       "first_seen": null,
@@ -376011,6 +376522,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xzips/baileyz",
           "title": "npm/@xzips/baileyz"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@xzipss/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xzipss/baileys",
+          "title": "npm/@xzipss/baileys"
         }
       ],
       "first_seen": null,
@@ -602945,6 +603468,18 @@
       "last_seen": null
     },
     {
+      "name": "b4n1-secrets",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/b4n1-secrets",
+          "title": "npm/b4n1-secrets"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "b5ffer-xor",
       "type": "npm",
       "sources": [
@@ -658080,18 +658615,6 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/blitz-zenith-flare-hapi",
           "title": "npm/blitz-zenith-flare-hapi"
-        }
-      ],
-      "first_seen": null,
-      "last_seen": null
-    },
-    {
-      "name": "blitzstrike",
-      "type": "npm",
-      "sources": [
-        {
-          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/blitzstrike",
-          "title": "npm/blitzstrike"
         }
       ],
       "first_seen": null,
