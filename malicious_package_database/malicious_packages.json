@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T21:44:05Z",
-  "total": 60346,
+  "generated_at": "2026-12-23T21:42:54Z",
+  "total": 60380,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -22787,6 +22787,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/claudedashbord",
           "title": "PyPI/claudedashbord"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "claudeeyes",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/claudeeyes",
+          "title": "PyPI/claudeeyes"
         }
       ],
       "first_seen": null,
@@ -134969,12 +134981,72 @@
       "last_seen": null
     },
     {
+      "name": "tg-host-helper-99",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-host-helper-99",
+          "title": "PyPI/tg-host-helper-99"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tg-hosting-utils",
       "type": "PyPI",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-hosting-utils",
           "title": "PyPI/tg-hosting-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-sync-flash-88",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-sync-flash-88",
+          "title": "PyPI/tg-sync-flash-88"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-sync-flash-90",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-sync-flash-90",
+          "title": "PyPI/tg-sync-flash-90"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-sync-flash-91",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-sync-flash-91",
+          "title": "PyPI/tg-sync-flash-91"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-sync-flash-93",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-sync-flash-93",
+          "title": "PyPI/tg-sync-flash-93"
         }
       ],
       "first_seen": null,
@@ -253786,6 +253858,18 @@
       "last_seen": null
     },
     {
+      "name": "@dcdavidev/thehouse-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@dcdavidev/thehouse-win32-x64",
+          "title": "npm/@dcdavidev/thehouse-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@dcl-regenesislabs/bevy-headless-server-darwin-x64",
       "type": "npm",
       "sources": [
@@ -329058,6 +329142,318 @@
       "last_seen": null
     },
     {
+      "name": "@okki-aireach/aireach-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli",
+          "title": "npm/@okki-aireach/aireach-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-darwin-arm64",
+          "title": "npm/@okki-aireach/aireach-cli-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-darwin-x64",
+          "title": "npm/@okki-aireach/aireach-cli-darwin-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-linux-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-linux-arm64",
+          "title": "npm/@okki-aireach/aireach-cli-linux-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-linux-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-linux-x64",
+          "title": "npm/@okki-aireach/aireach-cli-linux-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-mac-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-mac-arm64",
+          "title": "npm/@okki-aireach/aireach-cli-mac-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-mac-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-mac-x64",
+          "title": "npm/@okki-aireach/aireach-cli-mac-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-win32",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-win32",
+          "title": "npm/@okki-aireach/aireach-cli-win32"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-win64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-win64",
+          "title": "npm/@okki-aireach/aireach-cli-win64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-windows-ia32",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-windows-ia32",
+          "title": "npm/@okki-aireach/aireach-cli-windows-ia32"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-aireach/aireach-cli-windows-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-aireach/aireach-cli-windows-x64",
+          "title": "npm/@okki-aireach/aireach-cli-windows-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-global/okki-claw",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-global/okki-claw",
+          "title": "npm/@okki-global/okki-claw"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-global/okki-go",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-global/okki-go",
+          "title": "npm/@okki-global/okki-go"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okki-global/okki-go-taroball",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okki-global/okki-go-taroball",
+          "title": "npm/@okki-global/okki-go-taroball"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli",
+          "title": "npm/@okkishops/aireach-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-darwin-arm64",
+          "title": "npm/@okkishops/aireach-cli-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-darwin-x64",
+          "title": "npm/@okkishops/aireach-cli-darwin-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-linux-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-linux-arm64",
+          "title": "npm/@okkishops/aireach-cli-linux-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-linux-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-linux-x64",
+          "title": "npm/@okkishops/aireach-cli-linux-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-windows-ia32",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-windows-ia32",
+          "title": "npm/@okkishops/aireach-cli-windows-ia32"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/aireach-cli-windows-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/aireach-cli-windows-x64",
+          "title": "npm/@okkishops/aireach-cli-windows-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/social-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/social-cli",
+          "title": "npm/@okkishops/social-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/social-cli-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/social-cli-darwin-arm64",
+          "title": "npm/@okkishops/social-cli-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/social-cli-darwin-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/social-cli-darwin-x64",
+          "title": "npm/@okkishops/social-cli-darwin-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/social-cli-linux-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/social-cli-linux-x64",
+          "title": "npm/@okkishops/social-cli-linux-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@okkishops/social-cli-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@okkishops/social-cli-win32-x64",
+          "title": "npm/@okkishops/social-cli-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@oktz/curve25519-linux-arm64-gnu",
       "type": "npm",
       "sources": [
@@ -370042,6 +370438,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@vinzzofficial/baileys",
           "title": "npm/@vinzzofficial/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@vinzzstarid/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@vinzzstarid/baileys",
+          "title": "npm/@vinzzstarid/baileys"
         }
       ],
       "first_seen": null,
