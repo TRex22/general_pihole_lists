@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T21:42:54Z",
-  "total": 60380,
+  "generated_at": "2026-12-24T21:43:34Z",
+  "total": 60399,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -12434,6 +12434,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alka10",
           "title": "PyPI/alka10"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "alkosw4r",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/alkosw4r",
+          "title": "PyPI/alkosw4r"
         }
       ],
       "first_seen": null,
@@ -134981,6 +134993,126 @@
       "last_seen": null
     },
     {
+      "name": "tg-cyber-sync-2",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-cyber-sync-2",
+          "title": "PyPI/tg-cyber-sync-2"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-cyber-token-get",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-cyber-token-get",
+          "title": "PyPI/tg-cyber-token-get"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-100",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-100",
+          "title": "PyPI/tg-flash-cloud-100"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-101",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-101",
+          "title": "PyPI/tg-flash-cloud-101"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-102",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-102",
+          "title": "PyPI/tg-flash-cloud-102"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-104",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-104",
+          "title": "PyPI/tg-flash-cloud-104"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-94",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-94",
+          "title": "PyPI/tg-flash-cloud-94"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-96",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-96",
+          "title": "PyPI/tg-flash-cloud-96"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-97",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-97",
+          "title": "PyPI/tg-flash-cloud-97"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-flash-cloud-99",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-flash-cloud-99",
+          "title": "PyPI/tg-flash-cloud-99"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tg-host-helper-99",
       "type": "PyPI",
       "sources": [
@@ -134999,6 +135131,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-hosting-utils",
           "title": "PyPI/tg-hosting-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-pyhost-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-pyhost-sync",
+          "title": "PyPI/tg-pyhost-sync"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "tg-pyhost-sync-2",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-pyhost-sync-2",
+          "title": "PyPI/tg-pyhost-sync-2"
         }
       ],
       "first_seen": null,
@@ -164785,6 +164941,18 @@
       "last_seen": null
     },
     {
+      "name": "awsma_rails",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/awsma_rails",
+          "title": "RubyGems/awsma_rails"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "b00_arcguide",
       "type": "RubyGems",
       "sources": [
@@ -173695,6 +173863,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/chef_handler-statsd",
           "title": "RubyGems/chef_handler-statsd"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "chemtrails",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/chemtrails",
+          "title": "RubyGems/chemtrails"
         }
       ],
       "first_seen": null,
@@ -185095,6 +185275,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/newlogger",
           "title": "RubyGems/newlogger"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "newrelic_nsq_plugin",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/newrelic_nsq_plugin",
+          "title": "RubyGems/newrelic_nsq_plugin"
         }
       ],
       "first_seen": null,
@@ -285378,6 +285570,18 @@
       "last_seen": null
     },
     {
+      "name": "@invulnerabile/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@invulnerabile/baileys",
+          "title": "npm/@invulnerabile/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@iobandamwer/cache-helper",
       "type": "npm",
       "sources": [
@@ -289080,6 +289284,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@keyv/valkey",
           "title": "npm/@keyv/valkey"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@khafaxyz2010/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@khafaxyz2010/baileys",
+          "title": "npm/@khafaxyz2010/baileys"
         }
       ],
       "first_seen": null,
@@ -369490,6 +369706,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@vanexalabs-ai/vanexa-agent",
           "title": "npm/@vanexalabs-ai/vanexa-agent"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@vantaloom/plugin-conversations",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@vantaloom/plugin-conversations",
+          "title": "npm/@vantaloom/plugin-conversations"
         }
       ],
       "first_seen": null,
