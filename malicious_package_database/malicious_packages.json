@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T21:43:34Z",
-  "total": 60399,
+  "generated_at": "2026-12-25T21:41:59Z",
+  "total": 60414,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -10460,6 +10460,18 @@
       "last_seen": null
     },
     {
+      "name": "acme-internal",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/acme-internal",
+          "title": "PyPI/acme-internal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "acme-widget-layout-utils",
       "type": "PyPI",
       "sources": [
@@ -10550,6 +10562,42 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/adafruit-imageload",
           "title": "PyPI/adafruit-imageload"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "adalflow",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/adalflow",
+          "title": "PyPI/adalflow"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "adalflow-common",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/adalflow-common",
+          "title": "PyPI/adalflow-common"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "adalflow-runtime",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/adalflow-runtime",
+          "title": "PyPI/adalflow-runtime"
         }
       ],
       "first_seen": null,
@@ -17713,6 +17761,54 @@
       "last_seen": null
     },
     {
+      "name": "bitget-wallet-cli",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bitget-wallet-cli",
+          "title": "PyPI/bitget-wallet-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bitget-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bitget-wallet-mcp",
+          "title": "PyPI/bitget-wallet-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bitget-wallet-skill",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bitget-wallet-skill",
+          "title": "PyPI/bitget-wallet-skill"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bitget-wallet-skill-cli",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/bitget-wallet-skill-cli",
+          "title": "PyPI/bitget-wallet-skill-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "bitocinlib",
       "type": "PyPI",
       "sources": [
@@ -21911,6 +22007,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/celium-collateral-upgrade",
           "title": "PyPI/celium-collateral-upgrade"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "centaur-sdk",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/centaur-sdk",
+          "title": "PyPI/centaur-sdk"
         }
       ],
       "first_seen": null,
@@ -131652,6 +131760,18 @@
       "last_seen": null
     },
     {
+      "name": "swiftfetch",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/swiftfetch",
+          "title": "PyPI/swiftfetch"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "swiftypy",
       "type": "PyPI",
       "sources": [
@@ -157927,6 +158047,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/zyto",
           "title": "PyPI/zyto"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "zz-probe-387217693",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/zz-probe-387217693",
+          "title": "PyPI/zz-probe-387217693"
         }
       ],
       "first_seen": null,
@@ -275766,6 +275898,18 @@
       "last_seen": null
     },
     {
+      "name": "@gcss/win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@gcss/win32-x64",
+          "title": "npm/@gcss/win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@gdcorp-commerce/cx-api-connect",
       "type": "npm",
       "sources": [
@@ -363322,6 +363466,18 @@
       "last_seen": null
     },
     {
+      "name": "@tfnb666/taffy-ver",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@tfnb666/taffy-ver",
+          "title": "npm/@tfnb666/taffy-ver"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@than-xs/libsignal-node",
       "type": "npm",
       "sources": [
@@ -433982,6 +434138,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zervonex/baileys",
           "title": "npm/@zervonex/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@zervonexdev/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zervonexdev/baileys",
+          "title": "npm/@zervonexdev/baileys"
         }
       ],
       "first_seen": null,
@@ -596780,6 +596948,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/awake_tiger_z3n",
           "title": "npm/awake_tiger_z3n"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "awan-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/awan-baileys",
+          "title": "npm/awan-baileys"
         }
       ],
       "first_seen": null,
