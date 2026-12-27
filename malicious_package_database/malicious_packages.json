@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T21:42:52Z",
-  "total": 60416,
+  "generated_at": "2026-12-27T21:46:45Z",
+  "total": 60433,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -22019,6 +22019,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/centaur-sdk",
           "title": "PyPI/centaur-sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "centaur-sdk-py",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/centaur-sdk-py",
+          "title": "PyPI/centaur-sdk-py"
         }
       ],
       "first_seen": null,
@@ -53833,6 +53845,90 @@
       "last_seen": null
     },
     {
+      "name": "heleket-alternative",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-alternative",
+          "title": "PyPI/heleket-alternative"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-down",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-down",
+          "title": "PyPI/heleket-down"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-fixtures",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-fixtures",
+          "title": "PyPI/heleket-fixtures"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-invoice-creation",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-invoice-creation",
+          "title": "PyPI/heleket-invoice-creation"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-off",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-off",
+          "title": "PyPI/heleket-off"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-payment-statuses",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-payment-statuses",
+          "title": "PyPI/heleket-payment-statuses"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "heleket-sanctions",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/heleket-sanctions",
+          "title": "PyPI/heleket-sanctions"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "hell-cipher",
       "type": "PyPI",
       "sources": [
@@ -60898,6 +60994,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/lebinfmt",
           "title": "PyPI/lebinfmt"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "legacy-heleket-gateway",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/legacy-heleket-gateway",
+          "title": "PyPI/legacy-heleket-gateway"
         }
       ],
       "first_seen": null,
@@ -85073,6 +85181,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pkg-fallback",
           "title": "PyPI/pkg-fallback"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "pkgdiagpygl6ybc",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/pkgdiagpygl6ybc",
+          "title": "PyPI/pkgdiagpygl6ybc"
         }
       ],
       "first_seen": null,
@@ -135293,6 +135413,18 @@
       "last_seen": null
     },
     {
+      "name": "tg-rizzu-sync",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tg-rizzu-sync",
+          "title": "PyPI/tg-rizzu-sync"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tg-sync-flash-88",
       "type": "PyPI",
       "sources": [
@@ -150685,6 +150817,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/usdm-minting-client",
           "title": "PyPI/usdm-minting-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "usdt-invoice-no-kyc",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/usdt-invoice-no-kyc",
+          "title": "PyPI/usdt-invoice-no-kyc"
         }
       ],
       "first_seen": null,
@@ -344098,6 +344242,18 @@
       "last_seen": null
     },
     {
+      "name": "@rixxcodexyz/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rixxcodexyz/baileys",
+          "title": "npm/@rixxcodexyz/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@riyanofficial/baileys",
       "type": "npm",
       "sources": [
@@ -344776,6 +344932,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@ruby-team/sst-ui-commons",
           "title": "npm/@ruby-team/sst-ui-commons"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@rudyrustam/cobalt",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rudyrustam/cobalt",
+          "title": "npm/@rudyrustam/cobalt"
         }
       ],
       "first_seen": null,
@@ -350876,6 +351044,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@shurainc/baileys",
           "title": "npm/@shurainc/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@shvmkj/shipsy-child-canary",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@shvmkj/shipsy-child-canary",
+          "title": "npm/@shvmkj/shipsy-child-canary"
         }
       ],
       "first_seen": null,
@@ -369538,6 +369718,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@usaa-grp-payments-web-experience/bk-acknowledge-module",
           "title": "npm/@usaa-grp-payments-web-experience/bk-acknowledge-module"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@usaa-grp-payments-web-experience/bk-aem-tools",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@usaa-grp-payments-web-experience/bk-aem-tools",
+          "title": "npm/@usaa-grp-payments-web-experience/bk-aem-tools"
         }
       ],
       "first_seen": null,
@@ -574260,6 +574452,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/ati-requisites-form",
           "title": "npm/ati-requisites-form"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "ati-scrolls-popups",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/ati-scrolls-popups",
+          "title": "npm/ati-scrolls-popups"
         }
       ],
       "first_seen": null,
