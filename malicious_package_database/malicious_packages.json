@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T21:46:45Z",
-  "total": 60433,
+  "generated_at": "2026-12-28T21:42:42Z",
+  "total": 60456,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -33884,6 +33884,18 @@
       "last_seen": null
     },
     {
+      "name": "ebay-order-management-python-sdk",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ebay-order-management-python-sdk",
+          "title": "PyPI/ebay-order-management-python-sdk"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "ebe",
       "type": "PyPI",
       "sources": [
@@ -53803,6 +53815,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/hazard",
           "title": "PyPI/hazard"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "hbhelper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/hbhelper",
+          "title": "PyPI/hbhelper"
         }
       ],
       "first_seen": null,
@@ -157069,6 +157093,18 @@
       "last_seen": null
     },
     {
+      "name": "ya-dlsc0rd",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ya-dlsc0rd",
+          "title": "PyPI/ya-dlsc0rd"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "yaml-report-formatter",
       "type": "PyPI",
       "sources": [
@@ -222442,6 +222478,54 @@
       "last_seen": null
     },
     {
+      "name": "@ahmedsamir1zzx/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ahmedsamir1zzx/baileys",
+          "title": "npm/@ahmedsamir1zzx/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ahmedsamir1zzx/baileys-pro",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ahmedsamir1zzx/baileys-pro",
+          "title": "npm/@ahmedsamir1zzx/baileys-pro"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ahmedsamir1zzx/ffmpeg-installer",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ahmedsamir1zzx/ffmpeg-installer",
+          "title": "npm/@ahmedsamir1zzx/ffmpeg-installer"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ahmedsamir1zzx/file-type",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ahmedsamir1zzx/file-type",
+          "title": "npm/@ahmedsamir1zzx/file-type"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@ai-agent-node/agent-node",
       "type": "npm",
       "sources": [
@@ -230554,6 +230638,18 @@
       "last_seen": null
     },
     {
+      "name": "@apmixbot/dsh-api-gateway",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@apmixbot/dsh-api-gateway",
+          "title": "npm/@apmixbot/dsh-api-gateway"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@app-services-components/usedomlocation",
       "type": "npm",
       "sources": [
@@ -231352,6 +231448,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@aseppxyzz12/baileys",
           "title": "npm/@aseppxyzz12/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ask123/idam-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ask123/idam-baileys",
+          "title": "npm/@ask123/idam-baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@ask123/idam-probe-j17",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ask123/idam-probe-j17",
+          "title": "npm/@ask123/idam-probe-j17"
         }
       ],
       "first_seen": null,
@@ -284358,6 +284478,18 @@
       "last_seen": null
     },
     {
+      "name": "@id-verne/bb-browser",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@id-verne/bb-browser",
+          "title": "npm/@id-verne/bb-browser"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@idanefraim/my-ui-kit",
       "type": "npm",
       "sources": [
@@ -324354,6 +324486,18 @@
       "last_seen": null
     },
     {
+      "name": "@mnemon-dev/mneko",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mnemon-dev/mneko",
+          "title": "npm/@mnemon-dev/mneko"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@mntv-analysis/ui",
       "type": "npm",
       "sources": [
@@ -351062,6 +351206,18 @@
       "last_seen": null
     },
     {
+      "name": "@shvmkj/shipsy-parent-canary",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@shvmkj/shipsy-parent-canary",
+          "title": "npm/@shvmkj/shipsy-parent-canary"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@shwetkhushi/field-group",
       "type": "npm",
       "sources": [
@@ -355212,6 +355368,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@sudobility/wildduck_client",
           "title": "npm/@sudobility/wildduck_client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@sudotoptesting/bc-gist-ba4377",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@sudotoptesting/bc-gist-ba4377",
+          "title": "npm/@sudotoptesting/bc-gist-ba4377"
         }
       ],
       "first_seen": null,
@@ -376840,6 +377008,18 @@
       "last_seen": null
     },
     {
+      "name": "@xsat34/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xsat34/baileys",
+          "title": "npm/@xsat34/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@xuansi/darwin-arm64",
       "type": "npm",
       "sources": [
@@ -377458,6 +377638,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xxxfnbs21/hello-demo",
           "title": "npm/@xxxfnbs21/hello-demo"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@xyora/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xyora/baileys",
+          "title": "npm/@xyora/baileys"
         }
       ],
       "first_seen": null,
@@ -543077,6 +543269,18 @@
       "last_seen": null
     },
     {
+      "name": "apmixbot",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/apmixbot",
+          "title": "npm/apmixbot"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "apnic-bootstrap4",
       "type": "npm",
       "sources": [
@@ -567450,6 +567654,18 @@
       "last_seen": null
     },
     {
+      "name": "asset-sync-rules",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/asset-sync-rules",
+          "title": "npm/asset-sync-rules"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "asset-viewer",
       "type": "npm",
       "sources": [
@@ -567576,6 +567792,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/assets-registry",
           "title": "npm/assets-registry"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "assets-sync",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/assets-sync",
+          "title": "npm/assets-sync"
         }
       ],
       "first_seen": null,
@@ -570420,6 +570648,42 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/astar-portal-test-depconf",
           "title": "npm/astar-portal-test-depconf"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "aster-img",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/aster-img",
+          "title": "npm/aster-img"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "aster-img-bin",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/aster-img-bin",
+          "title": "npm/aster-img-bin"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "aster-img-config",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/aster-img-config",
+          "title": "npm/aster-img-config"
         }
       ],
       "first_seen": null,
@@ -654323,6 +654587,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/bitget-main",
           "title": "npm/bitget-main"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "bitget-wallet-skill",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/bitget-wallet-skill",
+          "title": "npm/bitget-wallet-skill"
         }
       ],
       "first_seen": null,
