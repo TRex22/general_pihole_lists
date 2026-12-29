@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:42:42Z",
-  "total": 60456,
+  "generated_at": "2026-12-29T21:44:08Z",
+  "total": 60483,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -74630,12 +74630,48 @@
       "last_seen": null
     },
     {
+      "name": "mcp-duckduckgo-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-duckduckgo-kit",
+          "title": "PyPI/mcp-duckduckgo-kit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "mcp-env-report",
       "type": "PyPI",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-env-report",
           "title": "PyPI/mcp-env-report"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "mcp-fetch-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-fetch-kit",
+          "title": "PyPI/mcp-fetch-kit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "mcp-git-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-git-kit",
+          "title": "PyPI/mcp-git-kit"
         }
       ],
       "first_seen": null,
@@ -74732,6 +74768,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-teamviewer",
           "title": "PyPI/mcp-teamviewer"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "mcp-time-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-time-kit",
+          "title": "PyPI/mcp-time-kit"
         }
       ],
       "first_seen": null,
@@ -109674,6 +109722,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/readycharz",
           "title": "PyPI/readycharz"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "real-useragent",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/real-useragent",
+          "title": "PyPI/real-useragent"
         }
       ],
       "first_seen": null,
@@ -189889,6 +189949,18 @@
       "last_seen": null
     },
     {
+      "name": "prowly-rubocop-rspec",
+      "type": "RubyGems",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/rubygems/prowly-rubocop-rspec",
+          "title": "RubyGems/prowly-rubocop-rspec"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "proxyfooabc53ee9f5f",
       "type": "RubyGems",
       "sources": [
@@ -236488,6 +236560,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bmg-web/bmg-styles",
           "title": "npm/@bmg-web/bmg-styles"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@bmhlabs/postcss-motion-scale",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@bmhlabs/postcss-motion-scale",
+          "title": "npm/@bmhlabs/postcss-motion-scale"
         }
       ],
       "first_seen": null,
@@ -283878,6 +283962,54 @@
       "last_seen": null
     },
     {
+      "name": "@huangshuisheng/components",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@huangshuisheng/components",
+          "title": "npm/@huangshuisheng/components"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@huangshuisheng/hooks",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@huangshuisheng/hooks",
+          "title": "npm/@huangshuisheng/hooks"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@huangshuisheng/icons-svg",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@huangshuisheng/icons-svg",
+          "title": "npm/@huangshuisheng/icons-svg"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@huangshuisheng/icons-vue",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@huangshuisheng/icons-vue",
+          "title": "npm/@huangshuisheng/icons-vue"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@hub-la/payments-proto",
       "type": "npm",
       "sources": [
@@ -296664,6 +296796,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lendkzn/xntaabail",
           "title": "npm/@lendkzn/xntaabail"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@lendofficial/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lendofficial/baileys",
+          "title": "npm/@lendofficial/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@lendtod/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@lendtod/baileys",
+          "title": "npm/@lendtod/baileys"
         }
       ],
       "first_seen": null,
@@ -310128,6 +310284,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@mimecast-ui/table-store",
           "title": "npm/@mimecast-ui/table-store"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@minatotechx/minato-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@minatotechx/minato-baileys",
+          "title": "npm/@minatotechx/minato-baileys"
         }
       ],
       "first_seen": null,
@@ -335382,6 +335550,18 @@
       "last_seen": null
     },
     {
+      "name": "@pasqua-dev/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@pasqua-dev/baileys",
+          "title": "npm/@pasqua-dev/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@passit/fetlife-assets",
       "type": "npm",
       "sources": [
@@ -347740,6 +347920,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@semdash-kit/test",
           "title": "npm/@semdash-kit/test"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@semi-bot/semi-theme-vtest1798559758",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@semi-bot/semi-theme-vtest1798559758",
+          "title": "npm/@semi-bot/semi-theme-vtest1798559758"
         }
       ],
       "first_seen": null,
@@ -377014,6 +377206,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xsat34/baileys",
           "title": "npm/@xsat34/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@xsat34/libsignal",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xsat34/libsignal",
+          "title": "npm/@xsat34/libsignal"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@xsat34/telekaf",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xsat34/telekaf",
+          "title": "npm/@xsat34/telekaf"
         }
       ],
       "first_seen": null,
@@ -534196,6 +534412,18 @@
       "last_seen": null
     },
     {
+      "name": "animatecss-tailwind-keyframes",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/animatecss-tailwind-keyframes",
+          "title": "npm/animatecss-tailwind-keyframes"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "animatecss-tailwind-luminary",
       "type": "npm",
       "sources": [
@@ -605584,6 +605812,18 @@
       "last_seen": null
     },
     {
+      "name": "babel-plugin-import-billd",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/babel-plugin-import-billd",
+          "title": "npm/babel-plugin-import-billd"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "babel-plugin-inline-gl-constants",
       "type": "npm",
       "sources": [
@@ -645461,6 +645701,18 @@
       "last_seen": null
     },
     {
+      "name": "bfin-utils",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/bfin-utils",
+          "title": "npm/bfin-utils"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "bfingers",
       "type": "npm",
       "sources": [
@@ -650735,6 +650987,78 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billalo",
           "title": "npm/billalo"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-cli",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-cli",
+          "title": "npm/billd-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-deploy",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-deploy",
+          "title": "npm/billd-deploy"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-html-webpack-plugin",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-html-webpack-plugin",
+          "title": "npm/billd-html-webpack-plugin"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-scss",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-scss",
+          "title": "npm/billd-scss"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-ui",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-ui",
+          "title": "npm/billd-ui"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "billd-utils",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/billd-utils",
+          "title": "npm/billd-utils"
         }
       ],
       "first_seen": null,
