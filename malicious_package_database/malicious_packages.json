@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T21:44:08Z",
-  "total": 60483,
+  "generated_at": "2026-12-30T21:42:48Z",
+  "total": 60508,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -47305,6 +47305,18 @@
       "last_seen": null
     },
     {
+      "name": "fastfetch",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/fastfetch",
+          "title": "PyPI/fastfetch"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "fastgptmini",
       "type": "PyPI",
       "sources": [
@@ -58593,6 +58605,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/iscord-webhook",
           "title": "PyPI/iscord-webhook"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "ishanx-helper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ishanx-helper",
+          "title": "PyPI/ishanx-helper"
         }
       ],
       "first_seen": null,
@@ -75350,6 +75374,18 @@
       "last_seen": null
     },
     {
+      "name": "metamask-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/metamask-mcp",
+          "title": "PyPI/metamask-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "metemask-sdk",
       "type": "PyPI",
       "sources": [
@@ -78136,6 +78172,18 @@
       "last_seen": null
     },
     {
+      "name": "neofetch",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/neofetch",
+          "title": "PyPI/neofetch"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "neov",
       "type": "PyPI",
       "sources": [
@@ -80174,6 +80222,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/okite",
           "title": "PyPI/okite"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "okx-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/okx-mcp",
+          "title": "PyPI/okx-mcp"
         }
       ],
       "first_seen": null,
@@ -83285,6 +83345,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/phabricator-client",
           "title": "PyPI/phabricator-client"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "phantom-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/phantom-mcp",
+          "title": "PyPI/phantom-mcp"
         }
       ],
       "first_seen": null,
@@ -108240,6 +108312,18 @@
       "last_seen": null
     },
     {
+      "name": "rabby-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/rabby-mcp",
+          "title": "PyPI/rabby-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "radishwxm5",
       "type": "PyPI",
       "sources": [
@@ -109848,6 +109932,42 @@
       "last_seen": null
     },
     {
+      "name": "recursive-common",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/recursive-common",
+          "title": "PyPI/recursive-common"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "recursiveai",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/recursiveai",
+          "title": "PyPI/recursiveai"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "recursiveai-cli",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/recursiveai-cli",
+          "title": "PyPI/recursiveai-cli"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "redis-di-processor",
       "type": "PyPI",
       "sources": [
@@ -109878,6 +109998,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/reedworker",
           "title": "PyPI/reedworker"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "reelpull",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/reelpull",
+          "title": "PyPI/reelpull"
         }
       ],
       "first_seen": null,
@@ -133836,6 +133968,18 @@
       "last_seen": null
     },
     {
+      "name": "tenpureto",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/tenpureto",
+          "title": "PyPI/tenpureto"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "tensofliw",
       "type": "PyPI",
       "sources": [
@@ -150985,6 +151129,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/useregent-generator",
           "title": "PyPI/useregent-generator"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "userhunt",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/userhunt",
+          "title": "PyPI/userhunt"
         }
       ],
       "first_seen": null,
@@ -286230,6 +286386,18 @@
       "last_seen": null
     },
     {
+      "name": "@ironwallet/mcp-server",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@ironwallet/mcp-server",
+          "title": "npm/@ironwallet/mcp-server"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@irys-solutions/odesa-main",
       "type": "npm",
       "sources": [
@@ -286787,6 +286955,10 @@
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@jayhackpro/jayshield",
+          "title": "npm/@jayhackpro/jayshield"
+        },
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/unmergable/npm/@jayhackpro/jayshield",
           "title": "npm/@jayhackpro/jayshield"
         }
       ],
@@ -344962,6 +345134,18 @@
       "last_seen": null
     },
     {
+      "name": "@rosyn/whats",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@rosyn/whats",
+          "title": "npm/@rosyn/whats"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@rothaus/falcologgerinternalstate",
       "type": "npm",
       "sources": [
@@ -355008,6 +355192,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@stageflight-testbed/a",
           "title": "npm/@stageflight-testbed/a"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@stainn/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@stainn/baileys",
+          "title": "npm/@stainn/baileys"
         }
       ],
       "first_seen": null,
@@ -377092,6 +377288,18 @@
       "last_seen": null
     },
     {
+      "name": "@xiven/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@xiven/baileys",
+          "title": "npm/@xiven/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@xjokerofficial/baileys",
       "type": "npm",
       "sources": [
@@ -379702,6 +379910,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/@zaamx/netme",
           "title": "npm/@zaamx/netme"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@zahidtechx/awan-baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@zahidtechx/awan-baileys",
+          "title": "npm/@zahidtechx/awan-baileys"
         }
       ],
       "first_seen": null,
@@ -479326,6 +479546,30 @@
       "last_seen": null
     },
     {
+      "name": "agentpost-cache-check",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/agentpost-cache-check",
+          "title": "npm/agentpost-cache-check"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "agentpost-review-cache",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/agentpost-review-cache",
+          "title": "npm/agentpost-review-cache"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "agentrc-security-poc-policy",
       "type": "npm",
       "sources": [
@@ -514425,6 +514669,30 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/amber-nugget-uvx187-project",
           "title": "npm/amber-nugget-uvx187-project"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "amber-otter-helper",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/amber-otter-helper",
+          "title": "npm/amber-otter-helper"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "amber-otter-helper.remote",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/amber-otter-helper.remote",
+          "title": "npm/amber-otter-helper.remote"
         }
       ],
       "first_seen": null,
@@ -642317,6 +642585,18 @@
       "last_seen": null
     },
     {
+      "name": "bender-i2l-loader",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/bender-i2l-loader",
+          "title": "npm/bender-i2l-loader"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "bender-lyaml-loader",
       "type": "npm",
       "sources": [
@@ -644567,6 +644847,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/betsense-frontend",
           "title": "npm/betsense-frontend"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "betspace",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/betspace",
+          "title": "npm/betspace"
         }
       ],
       "first_seen": null,
@@ -724655,6 +724947,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/withdrawn/npm/jagproject",
           "title": "npm/jagproject"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "jaysift",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/unmergable/npm/jaysift",
+          "title": "npm/jaysift"
         }
       ],
       "first_seen": null,
