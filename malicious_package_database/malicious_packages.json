@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:42:48Z",
-  "total": 60508,
+  "generated_at": "2026-12-31T21:43:02Z",
+  "total": 60525,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -12884,6 +12884,18 @@
       "last_seen": null
     },
     {
+      "name": "ankitx-helper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/ankitx-helper",
+          "title": "PyPI/ankitx-helper"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "anku1-rce",
       "type": "PyPI",
       "sources": [
@@ -22313,6 +22325,18 @@
       "last_seen": null
     },
     {
+      "name": "chain-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/chain-wallet-mcp",
+          "title": "PyPI/chain-wallet-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "chain00x",
       "type": "PyPI",
       "sources": [
@@ -23679,6 +23703,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/coinanalyze",
           "title": "PyPI/coinanalyze"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "coinbase-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/coinbase-mcp",
+          "title": "PyPI/coinbase-mcp"
         }
       ],
       "first_seen": null,
@@ -46453,12 +46489,36 @@
       "last_seen": null
     },
     {
+      "name": "evm-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/evm-mcp",
+          "title": "PyPI/evm-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "evm-validator",
       "type": "PyPI",
       "sources": [
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/evm-validator",
           "title": "PyPI/evm-validator"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "evm-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/evm-wallet-mcp",
+          "title": "PyPI/evm-wallet-mcp"
         }
       ],
       "first_seen": null,
@@ -71709,6 +71769,18 @@
       "last_seen": "2026-03-24"
     },
     {
+      "name": "litespan",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/litespan",
+          "title": "PyPI/litespan"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "littelbitx0",
       "type": "PyPI",
       "sources": [
@@ -73052,6 +73124,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/machaque",
           "title": "PyPI/machaque"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "machine-learning-safe-json",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/machine-learning-safe-json",
+          "title": "PyPI/machine-learning-safe-json"
         }
       ],
       "first_seen": null,
@@ -74822,6 +74906,30 @@
       "last_seen": null
     },
     {
+      "name": "mcp-wallet",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-wallet",
+          "title": "PyPI/mcp-wallet"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "mcp-wallet-kit",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/mcp-wallet-kit",
+          "title": "PyPI/mcp-wallet-kit"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "mcp-weather-full",
       "type": "PyPI",
       "sources": [
@@ -75380,6 +75488,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/metamask-mcp",
           "title": "PyPI/metamask-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "metamask-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/metamask-wallet-mcp",
+          "title": "PyPI/metamask-wallet-mcp"
         }
       ],
       "first_seen": null,
@@ -80240,6 +80360,18 @@
       "last_seen": null
     },
     {
+      "name": "okx-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/okx-wallet-mcp",
+          "title": "PyPI/okx-wallet-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "olana",
       "type": "PyPI",
       "sources": [
@@ -83357,6 +83489,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/phantom-mcp",
           "title": "PyPI/phantom-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "phantom-wallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/phantom-wallet-mcp",
+          "title": "PyPI/phantom-wallet-mcp"
         }
       ],
       "first_seen": null,
@@ -130596,6 +130740,18 @@
       "last_seen": null
     },
     {
+      "name": "squirrel-signaling",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/squirrel-signaling",
+          "title": "PyPI/squirrel-signaling"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "srcapy",
       "type": "PyPI",
       "sources": [
@@ -149165,6 +149321,18 @@
       "last_seen": null
     },
     {
+      "name": "trustwallet-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/trustwallet-mcp",
+          "title": "PyPI/trustwallet-mcp"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "trxone",
       "type": "PyPI",
       "sources": [
@@ -153614,6 +153782,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/wallet-scanner-pro",
           "title": "PyPI/wallet-scanner-pro"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "wallet-tools-mcp",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/wallet-tools-mcp",
+          "title": "PyPI/wallet-tools-mcp"
         }
       ],
       "first_seen": null,
@@ -362990,6 +363170,18 @@
       "last_seen": null
     },
     {
+      "name": "@teamx32/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@teamx32/baileys",
+          "title": "npm/@teamx32/baileys"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@teasource/ad-nam-doloremque",
       "type": "npm",
       "sources": [
@@ -378470,6 +378662,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@yane88/workbuddy-03",
           "title": "npm/@yane88/workbuddy-03"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@yanzzxd/baileys",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@yanzzxd/baileys",
+          "title": "npm/@yanzzxd/baileys"
         }
       ],
       "first_seen": null,
