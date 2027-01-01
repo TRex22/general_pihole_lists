@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:43:02Z",
-  "total": 60525,
+  "generated_at": "2027-01-01T21:44:22Z",
+  "total": 60531,
   "packages": [
     {
       "name": "amzn-codewhisperer-streaming-client",
@@ -28164,6 +28164,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/cryptolock",
           "title": "PyPI/cryptolock"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "cryptonia",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/cryptonia",
+          "title": "PyPI/cryptonia"
         }
       ],
       "first_seen": null,
@@ -78226,6 +78238,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/nayzakishere",
           "title": "PyPI/nayzakishere"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "nb-micromamba-kernels",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/nb-micromamba-kernels",
+          "title": "PyPI/nb-micromamba-kernels"
         }
       ],
       "first_seen": null,
@@ -153218,6 +153242,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/voicemetterr",
           "title": "PyPI/voicemetterr"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "voidx-helper",
+      "type": "PyPI",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/pypi/voidx-helper",
+          "title": "PyPI/voidx-helper"
         }
       ],
       "first_seen": null,
@@ -278994,6 +279030,30 @@
       "last_seen": null
     },
     {
+      "name": "@gpzhang2001/sharpkit-tools-darwin-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@gpzhang2001/sharpkit-tools-darwin-arm64",
+          "title": "npm/@gpzhang2001/sharpkit-tools-darwin-arm64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@gpzhang2001/sharpkit-tools-win32-x64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@gpzhang2001/sharpkit-tools-win32-x64",
+          "title": "npm/@gpzhang2001/sharpkit-tools-win32-x64"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
       "name": "@gqb333/baileys",
       "type": "npm",
       "sources": [
@@ -289936,6 +289996,18 @@
         {
           "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kennylindahl/malicious-npm-package",
           "title": "npm/@kennylindahl/malicious-npm-package"
+        }
+      ],
+      "first_seen": null,
+      "last_seen": null
+    },
+    {
+      "name": "@kestiro/cli-linux-arm64",
+      "type": "npm",
+      "sources": [
+        {
+          "url": "https://github.com/ossf/malicious-packages/tree/main/osv/malicious/npm/@kestiro/cli-linux-arm64",
+          "title": "npm/@kestiro/cli-linux-arm64"
         }
       ],
       "first_seen": null,
